@@ -3,6 +3,33 @@
   "agency_keep": "mental health|psychiatr|depression|anxiety|adhd|attention-?deficit|ptsd|post-?traumatic|trauma-informed|suicide|suicidal|self-?harm|postpartum|perinatal|prenatal|antenatal|maternal mental|maternal death|pregnancy-related death|maternal mortality|obsessive|ocd|eating disorder|anorexia|bulimia|binge eating|body dysmorph|antidepressant|psychotropic|telepsych|substance use|addiction|overdose|bipolar|pmdd|perimenopause|burnout",
   "topics": [
     {
+      "name": "FBT",
+      "pubmed": [
+        "((\"family-based treatment\" OR \"family based treatment\" OR \"family-based therapy\" OR \"family based therapy\" OR (Maudsley AND (approach OR method OR model OR family OR treatment OR therapy))) AND (anorexia OR bulimia OR \"eating disorder\" OR adolescent OR \"young people\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "\"family-based treatment\" OR \"family-based therapy\" OR \"Maudsley approach\" eating disorder adolescent",
+      "keywords": "family[- ]based (?:treatment|therapy|treatments|therapies)|Maudsley[- ](?:approach|method|model|family|treatment|therapy)|(?:\\bFBT\\b.{0,80}(?:anorexia|bulimia|eating disorder)|(?:anorexia|bulimia|eating disorder).{0,80}\\bFBT\\b)",
+      "agency_keywords": []
+    },
+    {
+      "name": "REBT",
+      "pubmed": [
+        "((\"rational emotive\" OR \"rational-emotive\" OR REBT[Title] OR REBT[Abstract]) AND (therap* OR treatment OR behavioral OR behavioural)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "\"rational emotive behavior therapy\" OR \"rational emotive behaviour therapy\" OR \"rational-emotive therapy\" OR REBT",
+      "keywords": "rational[- ]emotive(?:[- ]behavio(?:u)?r(?:al)?)?(?:[- ]therap)?|\\bREBT\\b",
+      "agency_keywords": []
+    },
+    {
+      "name": "DBT",
+      "pubmed": [
+        "((\"dialectical behavior therapy\" OR \"dialectical behaviour therapy\" OR \"dialectical behavioral therapy\" OR \"dialectical behavioural therapy\" OR DBT[Title]) AND (borderline OR BPD OR \"eating disorder\" OR anorexia OR bulimia OR \"self-harm\" OR \"self harm\" OR suicid* OR PTSD OR adolescent OR depression OR anxiety OR emotion*)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "\"dialectical behavior therapy\" OR \"dialectical behaviour therapy\" OR \"dialectical behavioural therapy\"",
+      "keywords": "dialectical behavio(?:u)?r(?:al)? therap|\\bDBT\\b",
+      "agency_keywords": []
+    },
+    {
       "name": "Deprescribing",
       "pubmed": [
         "((deprescribing OR \"medication discontinuation\" OR tapering) AND (antidepressant OR psychotropic OR antipsychotic OR benzodiazepine OR stimulant OR \"psychiatric medication\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
@@ -35,7 +62,7 @@
         "((\"obsessive-compulsive\" OR OCD[Title]) AND (treatment OR SSRI OR \"exposure and response\" OR ERP OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
       ],
       "openalex": null,
-      "keywords": "obsessive[- ]compulsive|\\bocd\\b",
+      "keywords": "obsessive[- ]compulsive(?! personality)(?!, and other.{0,80}personality)|\\bocd\\b",
       "agency_keywords": [
         "obsessive-compulsive",
         "obsessive compulsive",
@@ -149,7 +176,7 @@
         "((pharmacotherapy OR medication OR antidepressant) AND (psychotherapy OR CBT OR DBT) AND (depression OR anxiety OR ADHD OR PTSD) AND (combined OR combination OR \"plus psychotherapy\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
       ],
       "openalex": null,
-      "keywords": "combined (?:treatment|therapy)|combination therapy|psychotherapy and (?:medication|antidepressant|pharmacotherapy)|(?:medication|pharmacotherapy) and psychotherapy",
+      "keywords": "combined (?:psychotherapy|pharmacotherapy|medication)|combination (?:psychotherapy|pharmacotherapy)|combined treatment (?:of|for) (?:depression|anxiety|adhd|ptsd|ocd)|psychotherapy and (?:medication|antidepressant|pharmacotherapy)|(?:medication|pharmacotherapy) and psychotherapy|antidepressants? in addition to psychotherapy|psychotherapy, antidepressants?, and combined|medication and (?:CBT|DBT|REBT|cognitive)|adding (?:cognitive behavioral therapy|CBT|DBT|psychotherapy) to (?:medication|pharmacotherapy|antidepressant|quetiapine|ssri)",
       "agency_keywords": []
     },
     {
@@ -194,6 +221,15 @@
         "panic disorder",
         "generalized anxiety"
       ]
+    },
+    {
+      "name": "CBT",
+      "pubmed": [
+        "((\"cognitive behavioral therapy\" OR \"cognitive behavioural therapy\" OR \"cognitive-behavioral therapy\" OR \"cognitive-behavioural therapy\" OR \"cognitive behavioral treatment\" OR CBT[Title]) AND (depression OR anxiety OR PTSD OR \"post-traumatic\" OR OCD OR \"obsessive-compulsive\" OR ADHD OR \"eating disorder\" OR anorexia OR bulimia OR insomnia OR transdiagnostic OR psychiatric OR \"mental health\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "\"cognitive behavioral therapy\" OR \"cognitive behavioural therapy\" depression anxiety PTSD OCD ADHD",
+      "keywords": "cognitive[- ]behavio(?:u)?r(?:al)? therap|\\bCBT(?:-?[IEP])?\\b",
+      "agency_keywords": []
     }
   ],
   "rss_feeds": [
