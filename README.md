@@ -18,4 +18,4 @@
 }
 ```
 
-`updated` is an ISO 8601 timestamp in America/New_York. Items are newest first and are deduplicated by DOI or URL. The feed is public research only (journals, NIH, CDC, WHO, and similar). It does not include social-media content.
+`updated` is an ISO 8601 timestamp in America/New_York. Items are newest first and are deduplicated by DOI or URL.
