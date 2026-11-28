@@ -1,10 +1,4 @@
-# ShopePsych research feed
-
-Public, keyless JSON feed of recent peer-reviewed and official-agency research relevant to [ShopePsych.com](https://shopepsych.com), a New York psychiatric practice.
-
 **Feed URL (no API key):** https://raw.githubusercontent.com/jtannahill/shopepsych-research-feed/main/feed.json
-
-Refreshed hourly (and on demand). The file is only committed when the item list changes.
 
 ## Schema
 
