@@ -1,4 +1,4 @@
-**Feed URL (no API key):** https://raw.githubusercontent.com/jtannahill/shopepsych-research-feed/main/feed.json
+**Feed URL (no API key):** https://raw.githubusercontent.com/jtannahill/psych-research-feed/main/feed.json
 
 ## Schema
 
