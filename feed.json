@@ -1,14 +1,6 @@
 {
-  "updated": "2026-11-28T15:27:43-05:00",
+  "updated": "2026-11-28T15:49:20-05:00",
   "items": [
-    {
-      "title": "Systematic review and meta-analysis: the effectiveness of cognitive behavioral therapy and eye movement desensitization and reprocessing in children and adolescents",
-      "summary": "Post-traumatic stress disorder (PTSD) is prevalent among children and adolescents, with cognitive behavioral therapy (CBT) and eye movement desensitization and reprocessing (EMDR) widely used treatment options. This study compared the effects of CBT and EMDR in children and adolescents using a meta-analysis approach.PubMed, EMBASE, CENTRAL, CINAHL, ProQuest Dissertations & Theses, and PsycInfo were searched in March 2025.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2731855",
-      "published": "2026-12",
-      "topic": "CBT"
-    },
     {
       "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
       "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
@@ -18,19 +10,19 @@
       "topic": "Trauma"
     },
     {
-      "title": "Non-pharmacological augmentation of trauma-focused psychotherapy for PTSD: a systematic review and meta-analysis",
-      "summary": "Trauma-focused psychotherapies (TFPs) effectively treat post-traumatic stress disorder (PTSD), yet patients show variable response or discontinue treatment. Numerous augmentation strategies have been developed to address these barriers, but the field lacks a framework that extends beyond mechanistic categories as well as a meta-analytic synthesis of their effects.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2745500",
-      "published": "2026-12",
-      "topic": "Trauma"
-    },
-    {
       "title": "Effectiveness of cognitive behavioral therapy for postpartum depression: a systematic review and meta‑analysis",
       "summary": "Postpartum depression (PPD) affects 17.22% of women worldwide and represents a major public‑health concern. Cognitive-behavioral therapy (CBT) is a recommended intervention for PPD.",
       "source": "Psychiatry Res",
       "url": "https://doi.org/10.1016/j.psychres.2026.117471",
       "published": "2026-12",
+      "topic": "CBT"
+    },
+    {
+      "title": "Internet-based cognitive behavioral therapy for common mental disorders in children and adolescents: a systematic review and meta-analysis of randomized controlled trials",
+      "summary": "Evidence on the efficacy of internet-based cognitive behavioral therapy (iCBT) in children and adolescents with clinically diagnosed common mental disorders remains fragmented, and the relative efficacy of guided and unguided iCBT is unclear. The objective of the current study is to evaluate the efficacy of iCBT in reducing symptoms of depressive disorders, anxiety disorders, obsessive-compulsive disorder (OCD), and post-traumatic stress disorder (PTSD), and to further examine differences in efficacy between guided and unguided iCBT.",
+      "source": "Translational Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04581-7",
+      "published": "2026-11-27",
       "topic": "CBT"
     },
     {
@@ -66,6 +58,14 @@
       "topic": "REBT"
     },
     {
+      "title": "The Effectiveness of Dialectical Behavior Therapy in Reducing Self-Directed Violence and Suicidality in Usual Care Settings: A Meta-Analysis",
+      "summary": "Dialectical behavior therapy (DBT) has shown efficacy in reducing suicidality, though less is known about its effectiveness when delivered in usual care (UC) settings, where the resource-intensive nature of the program often results in modifications during implementation. This systematic meta-analysis examined the effectiveness of DBT in reducing suicidality-related outcomes when delivered in usual care settings.",
+      "source": "J Clin Psychol",
+      "url": "https://doi.org/10.1002/jclp.70195",
+      "published": "2026-11",
+      "topic": "DBT"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -98,6 +98,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
+      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
+      "source": "CDC MMWR",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
+      "published": "2026-10-13",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -106,12 +114,12 @@
       "topic": "ADHD"
     },
     {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
+      "title": "Effectiveness of Digital Psychological Interventions for Adolescents With Chronic Pain and Comorbid Anxiety and/or Depression: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "summary": "Adolescence is a high-risk period for co-occurring conditions like chronic pain, anxiety, and depression. Although digital psychological interventions offer a scalable and accessible alternative to traditional care, their comprehensive efficacy in addressing these interconnected symptoms remains underexplored.",
+      "source": "J Adolesc",
+      "url": "https://doi.org/10.1002/jad.70236",
+      "published": "2026-10",
+      "topic": "Child and Adolescent Psychiatry"
     },
     {
       "title": "Comparing Video-Based and Face-to-Face Psychotherapy: Systematic Review and Multilevel Meta-Analysis Across Mental Disorders",
@@ -138,12 +146,12 @@
       "topic": "OCD"
     },
     {
-      "title": "Systematically developed, comprehensive atlas of unique evidence-based psychological interventions for severe mental disorders",
-      "summary": "The existent classifications of the distinct evidence-based psychological interventions (EBPs) are broad, not systematically developed or restricted to one mental disorder. To identify the unique EBPs and their variations evaluated for six severe mental disorders (schizophrenia and psychosis, bipolar disorders, bulimia nervosa, anorexia nervosa, one type of substance use and borderline personality).",
-      "source": "BMJ Ment Health",
-      "url": "https://doi.org/10.1136/bmjment-2026-302555",
-      "published": "2026-07-15",
-      "topic": "Eating Disorders"
+      "title": "Non-specialist delivered psychosocial care after war and interpersonal violence: a systematic review and meta-analysis",
+      "summary": "The effectiveness of non-specialist provider-delivered care for mood and anxiety disorders has been established, but effects in violence-exposed populations remain unclear. We examine the net effectiveness of psychosocial treatments delivered by non-specialists to adults experiencing distress following interpersonal and war-related violence.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00123-9",
+      "published": "2026-07",
+      "topic": "Trauma"
     },
     {
       "title": "Ketamine Infusions and Rapid Reduction of Suicidal and Depressive Symptoms in Major Depressive Episode: A Systematic Review and Meta-Analysis",
@@ -152,14 +160,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0612",
       "published": "2026-07-01",
       "topic": "Depression"
-    },
-    {
-      "title": "Efficacy and Safety of Ecopipam for Tourette Syndrome: A Phase 3 Randomized Clinical Trial",
-      "summary": "IMPORTANCE: Current Tourette syndrome (TS) pharmacotherapy is hindered by adverse effects and high discontinuation rates. To evaluate the safety and maintenance of effect of ecopipam, a selective dopamine D1 receptor antagonist, for up to 24 weeks for TS.",
-      "source": "JAMA Neurol",
-      "url": "https://doi.org/10.1001/jamaneurol.2026.1431",
-      "published": "2026-07-01",
-      "topic": "Child and Adolescent Psychiatry"
     },
     {
       "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
