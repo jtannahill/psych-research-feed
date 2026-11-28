@@ -1,6 +1,6 @@
 {
   "pubmed_quality_filter": "(Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])",
-  "agency_keep": "mental health|psychiatr|depression|anxiety|adhd|attention-?deficit|ptsd|post-?traumatic|trauma-informed|suicide|suicidal|self-?harm|postpartum|perinatal|prenatal|antenatal|maternal mental|maternal death|pregnancy-related death|maternal mortality|obsessive|ocd|eating disorder|anorexia|bulimia|binge eating|body dysmorph|antidepressant|psychotropic|telepsych|substance use|addiction|overdose|bipolar|pmdd|perimenopause|burnout",
+  "agency_keep": "mental health|psychiatr|depression|anxiety|adhd|attention-?deficit|ptsd|post-?traumatic|trauma-informed|suicide|suicidal|self-?harm|postpartum|perinatal|prenatal|antenatal|maternal mental|maternal death|pregnancy-related death|maternal mortality|obsessive|ocd|eating disorder|anorexia|bulimia|binge eating|body dysmorph|antidepressant|psychotropic|telepsych|substance use|addiction|overdose|bipolar|pmdd|perimenopause|burnout|schizophrenia|psychosis|psychotic|insomnia|dementia|alzheimer|geriatric|esketamine|zuranolone|xanomeline|karxt|cobenfy|antipsychotic",
   "topics": [
     {
       "name": "FBT",
@@ -59,7 +59,8 @@
     {
       "name": "OCD",
       "pubmed": [
-        "((\"obsessive-compulsive\" OR OCD[Title]) AND (treatment OR SSRI OR \"exposure and response\" OR ERP OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+        "((\"obsessive-compulsive\" OR OCD[Title]) AND (treatment OR SSRI OR \"exposure and response\" OR ERP OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])",
+        "((obsessive-compulsive OR OCD[Title]) AND (Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt] OR \"practice guideline\" OR \"clinical practice guideline\" OR CANMAT OR ICOCS))"
       ],
       "openalex": null,
       "keywords": "obsessive[- ]compulsive(?! personality)(?!, and other.{0,80}personality)|\\bocd\\b",
@@ -104,7 +105,7 @@
         "((telepsychiatry OR \"telehealth psychiatry\" OR \"virtual psychiatric\" OR \"video-based psychiatric\") AND (treatment OR medication OR psychotherapy OR effectiveness OR trial)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
       ],
       "openalex": null,
-      "keywords": "telepsych|tele-?mental|telemental|video-based psych|virtual psych|digital mental health|video-based psychotherapy",
+      "keywords": "telepsych|tele-?mental|telemental|video-based psych|virtual psych|video-based psychotherapy|telehealth psychiatry",
       "agency_keywords": [
         "telepsych",
         "tele-mental",
@@ -148,7 +149,7 @@
         "((burnout OR \"occupational stress\" OR \"work-related stress\" OR \"workplace stress\") AND (anxiety OR depression OR \"mental health\") AND (intervention OR treatment OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
       ],
       "openalex": null,
-      "keywords": "\\bburnout\\b|occupational stress|work(?:place|-related) stress",
+      "keywords": "occupational stress|work(?:place|-related) stress|(?:job|occupational|workplace|work-related) burnout|(?:burnout).{0,40}(?:workplace|occupational|job|work-related)|(?:workplace|occupational|job|work-related).{0,40}burnout",
       "agency_keywords": [
         "burnout",
         "occupational stress",
@@ -230,6 +231,95 @@
       "openalex": "\"cognitive behavioral therapy\" OR \"cognitive behavioural therapy\" depression anxiety PTSD OCD ADHD",
       "keywords": "cognitive[- ]behavio(?:u)?r(?:al)? therap|\\bCBT(?:-?[IEP])?\\b",
       "agency_keywords": []
+    },
+    {
+      "name": "Bipolar Disorder",
+      "pubmed": [
+        "((bipolar[Title] OR \"bipolar disorder\") AND (treatment OR pharmacotherapy OR lithium OR lamotrigine OR \"mood stabilizer\" OR antipsychotic OR psychotherapy OR psychoeducation OR \"maintenance treatment\")) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))"
+      ],
+      "openalex": "bipolar disorder treatment pharmacotherapy OR lithium OR psychotherapy review",
+      "keywords": "\\bbipolar disorder\\b|\\bbipolar I\\b|\\bbipolar II\\b|\\bbipolar depression\\b|\\bmanic episode\\b",
+      "agency_keywords": [
+        "bipolar"
+      ]
+    },
+    {
+      "name": "Schizophrenia",
+      "pubmed": [
+        "((schizophrenia[Title] OR schizoaffective[Title] OR (psychosis[Title] AND (antipsychotic OR treatment))) AND (treatment OR pharmacotherapy OR antipsychotic OR clozapine OR xanomeline OR KarXT OR Cobenfy OR psychotherapy OR \"coordinated specialty\")) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))"
+      ],
+      "openalex": "schizophrenia antipsychotic OR xanomeline OR psychotherapy treatment review",
+      "keywords": "\\bschizophren|\\bschizoaffective\\b|\\bpsychotic disorder\\b|\\bpsychosis\\b|\\bxanomeline|\\bkarxt\\b|\\bcobenfy\\b",
+      "agency_keywords": [
+        "schizophrenia",
+        "psychosis",
+        "psychotic",
+        "xanomeline",
+        "karxt",
+        "cobenfy"
+      ]
+    },
+    {
+      "name": "Insomnia",
+      "pubmed": [
+        "((insomnia[Title] OR \"CBT-I\" OR \"cognitive behavioral therapy for insomnia\") AND (treatment OR CBT OR pharmacotherapy OR hypnotic OR daridorexant OR suvorexant OR lemborexant OR \"orexin antagonist\") AND (psychiatr* OR depression OR anxiety OR bipolar OR ADHD OR \"mental health\")) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))"
+      ],
+      "openalex": "insomnia CBT-I OR pharmacotherapy depression OR anxiety review",
+      "keywords": "\\binsomnia\\b|\\bCBT-I\\b|cognitive behavioral therapy for insomnia|orexin antagonist",
+      "agency_keywords": [
+        "insomnia",
+        "CBT-I",
+        "cbt-i"
+      ]
+    },
+    {
+      "name": "Geriatric Psychiatry",
+      "pubmed": [
+        "(((geriatric[Title] OR \"older adults\"[Title] OR \"late-life\"[Title] OR dementia[Title] OR Alzheimer[Title]) AND (depression OR anxiety OR antipsychotic OR antidepressant OR psychiatry OR \"mental health\" OR agitation OR \"behavioral symptoms\") AND (treatment OR pharmacotherapy OR psychotherapy OR deprescrib* OR management))) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))",
+        "((dementia[Title] OR Alzheimer[Title] OR \"late-life depression\" OR \"geriatric psychiatry\") AND (agitation OR antipsychotic OR antidepressant OR deprescrib* OR depression) AND (Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt] OR \"expert consensus\" OR Meta-Analysis[pt] OR Systematic Review[pt]))"
+      ],
+      "openalex": "geriatric psychiatry OR late-life depression OR dementia antipsychotic treatment review",
+      "keywords": "\\bgeriatric psychiatr|\\blate-life (?:depression|anxiety)|\\bolder adults?\\b.{0,60}(?:depress|anxiety|psychiatr|antipsychotic)|\\bdementia\\b.{0,80}(?:antipsychotic|agitation|depress|psychiatr)|(?:antipsychotic|agitation).{0,80}\\bdementia\\b|\\balzheimer.{0,80}(?:antipsychotic|agitation|depress|psychiatr|anxiety)|(?:antipsychotic|agitation|depress|psychiatr).{0,80}\\balzheimer",
+      "agency_keywords": [
+        "geriatric",
+        "dementia",
+        "alzheimer",
+        "late-life depression"
+      ]
+    },
+    {
+      "name": "Psychopharmacology",
+      "pubmed": [
+        "((esketamine[Title] OR Spravato OR zuranolone OR Zurzuvae OR (xanomeline AND trospium) OR KarXT OR Cobenfy OR ((semaglutide OR tirzepatide OR \"GLP-1\" OR \"glucagon-like peptide\") AND (depress* OR suicid* OR anxiety OR psychiatr* OR \"mental health\")) OR ((psychotropic OR antidepressant[Title] OR antipsychotic[Title]) AND (\"drug safety\" OR \"adverse effect\" OR \"boxed warning\" OR pharmacovigilance OR \"FDA approv*\"))) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))"
+      ],
+      "openalex": "esketamine OR zuranolone OR xanomeline-trospium OR KarXT OR GLP-1 psychiatric depression suicide review",
+      "keywords": "\\besketamine\\b|\\bspravato\\b|\\bzuranolone\\b|\\bzurzuvae\\b|\\bxanomeline|\\bkarxt\\b|\\bcobenfy\\b|(?:glp-1|glucagon-like peptide|semaglutide|tirzepatide).{0,80}(?:depress|suicid|anxiety|psychiatr)|(?:depress|suicid|anxiety|psychiatr).{0,80}(?:glp-1|semaglutide|tirzepatide)|boxed warning|pharmacovigilance",
+      "agency_keywords": [
+        "esketamine",
+        "zuranolone",
+        "xanomeline",
+        "karxt",
+        "cobenfy",
+        "glp-1",
+        "boxed warning",
+        "pharmacovigilance",
+        "drug safety"
+      ]
+    },
+    {
+      "name": "Suicide Prevention",
+      "pubmed": [
+        "((\"suicide prevention\"[Title] OR \"suicidal ideation\"[Title] OR \"suicide risk\"[Title] OR \"suicide attempt\"[Title] OR \"safety planning\"[Title] OR \"lethal means\") AND (prevention OR intervention OR screening OR treatment OR psychotherapy OR ketamine OR esketamine) AND (psychiatr* OR depression OR bipolar OR \"mental health\" OR adolescent OR veteran)) AND ((Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt]))",
+        "((\"suicide prevention\"[Title] OR \"suicide attempt\"[Title] OR \"self-harm\"[Title] OR \"self harm\"[Title]) AND (youth OR adolescent OR \"stepped-care\" OR \"stepped care\" OR \"safety planning\") AND (Randomized Controlled Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Meta-Analysis[pt] OR Systematic Review[pt]))"
+      ],
+      "openalex": "suicide prevention intervention OR safety planning OR screening review",
+      "keywords": "\\bsuicide prevention\\b|suicid(?:al|e) (?:ideation|risk|attempt|mortality)|safety planning|lethal means",
+      "agency_keywords": [
+        "suicide prevention",
+        "suicidal ideation",
+        "suicide risk",
+        "safety planning"
+      ]
     }
   ],
   "rss_feeds": [
@@ -251,6 +341,16 @@
     {
       "name": "WHO",
       "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "type": "agency"
+    },
+    {
+      "name": "NIMH News",
+      "url": "https://www.nimh.nih.gov/site-info/index-rss.atom",
+      "type": "agency"
+    },
+    {
+      "name": "SAMHSA",
+      "url": "https://www.samhsa.gov/newsroom/press-announcements/rss",
       "type": "agency"
     }
   ],
@@ -282,8 +382,149 @@
       "World Psychiatry",
       "Mol Psychiatry",
       "Biol Psychiatry",
-      "CNS Drugs"
+      "CNS Drugs",
+      "JAMA Psychiatry",
+      "Lancet Psychiatry",
+      "N Engl J Med",
+      "New England Journal of Medicine",
+      "J Clin Psychiatry",
+      "Br J Psychiatry",
+      "Neuropsychopharmacology",
+      "Psychol Med",
+      "Cochrane Database Syst Rev",
+      "Cochrane Database of Systematic Reviews",
+      "J Affect Disord",
+      "Schizophr Bull",
+      "Bipolar Disord",
+      "Sleep",
+      "NEJM",
+      "Journal of Clinical Psychiatry",
+      "British Journal of Psychiatry",
+      "Psychological Medicine",
+      "Neuropsychopharmacol",
+      "Schizophrenia Bulletin",
+      "Transl Psychiatry",
+      "Translational Psychiatry",
+      "Acta Psychiatr Scand",
+      "J Child Psychol Psychiatry",
+      "Clin Psychol Rev",
+      "Nat Ment Health",
+      "Psychiatr Serv"
     ],
-    "allowlist": []
+    "allowlist": [
+      "Am J Psychiatry",
+      "American Journal of Psychiatry",
+      "Arch Gen Psychiatry",
+      "JAMA Psychiatry",
+      "JAMA",
+      "Lancet Psychiatry",
+      "Lancet",
+      "World Psychiatry",
+      "N Engl J Med",
+      "NEJM",
+      "New England Journal of Medicine",
+      "BMJ",
+      "J Clin Psychiatry",
+      "Journal of Clinical Psychiatry",
+      "Biol Psychiatry",
+      "Biological Psychiatry",
+      "Br J Psychiatry",
+      "British Journal of Psychiatry",
+      "JAACAP",
+      "J Am Acad Child",
+      "Mol Psychiatry",
+      "Molecular Psychiatry",
+      "Psychol Med",
+      "Psychological Medicine",
+      "Neuropsychopharmacology",
+      "Neuropsychopharmacol",
+      "Cochrane Database Syst Rev",
+      "Cochrane Database of Systematic Reviews",
+      "Schizophr Bull",
+      "Schizophrenia Bulletin",
+      "Sleep",
+      "Obstet Gynecol",
+      "Obstetrics & Gynecology",
+      "Obstetrics and Gynecology",
+      "MMWR",
+      "CNS Drugs",
+      "Transl Psychiatry",
+      "Translational Psychiatry",
+      "Int J Eat Disord",
+      "International Journal of Eating Disorders",
+      "Eur Eat Disord Rev",
+      "European Eating Disorders Review",
+      "Eur J Psychotraumatol",
+      "European Journal of Psychotraumatology",
+      "J Affect Disord",
+      "Journal of Affective Disorders",
+      "Acta Psychiatr Scand",
+      "Acta Psychiatrica Scandinavica",
+      "J Child Psychol Psychiatry",
+      "Journal of Child Psychology and Psychiatry",
+      "Clin Psychol Rev",
+      "Clinical Psychology Review",
+      "Arch Womens Ment Health",
+      "Archives of Women's Mental Health",
+      "Eur Neuropsychopharmacol",
+      "European Neuropsychopharmacology",
+      "J Psychopharmacol",
+      "Journal of Psychopharmacology",
+      "J Clin Psychopharmacol",
+      "J Child Adolesc Psychopharmacol",
+      "Schizophr Res",
+      "Schizophrenia Research",
+      "Bipolar Disord",
+      "Bipolar Disorders",
+      "Int J Bipolar Disord",
+      "J Anxiety Disord",
+      "Depress Anxiety",
+      "Addiction",
+      "Drug Alcohol Depend",
+      "Psychol Bull",
+      "Psychological Bulletin",
+      "Annu Rev Clin Psychol",
+      "Nat Rev",
+      "Nat Ment Health",
+      "Nature Mental Health",
+      "Psychother Psychosom",
+      "Behav Res Ther",
+      "Eur Psychiatry",
+      "European Psychiatry",
+      "Can J Psychiatry",
+      "Aust N Z J Psychiatry",
+      "J Psychiatr Res",
+      "Journal of Psychiatric Research",
+      "Curr Opin Psychiatry",
+      "Psychiatr Clin North Am",
+      "Alcohol Clin Exp Res",
+      "Harv Rev Psychiatry",
+      "Harvard Review of Psychiatry",
+      "J Consult Clin Psychol",
+      "Sleep Med Rev",
+      "J Clin Sleep Med",
+      "Int J Neuropsychopharmacol",
+      "Ann Intern Med",
+      "PLoS Med",
+      "Pediatrics",
+      "Am J Obstet Gynecol",
+      "J Trauma Stress",
+      "Ther Adv Psychopharmacol",
+      "Pharmacopsychiatry",
+      "Int Clin Psychopharmacol",
+      "Child Adolesc Psychiatr Clin N Am",
+      "Early Interv Psychiatry",
+      "Epidemiol Psychiatr Sci",
+      "J Occup Health Psychol",
+      "Occup Environ Med",
+      "NPJ Digit Med",
+      "Telemed J E Health",
+      "Psychiatr Serv",
+      "Psychiatric Services",
+      "Am J Addict",
+      "J Subst Abuse Treat",
+      "J Subst Use Addict Treat",
+      "Addiction Sci Clin Pract"
+    ]
   }
 }
