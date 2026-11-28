@@ -1,0 +1,253 @@
+{
+  "pubmed_quality_filter": "(Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])",
+  "agency_keep": "mental health|psychiatr|depression|anxiety|adhd|attention-?deficit|ptsd|post-?traumatic|trauma-informed|suicide|suicidal|self-?harm|postpartum|perinatal|prenatal|antenatal|maternal mental|maternal death|pregnancy-related death|maternal mortality|obsessive|ocd|eating disorder|anorexia|bulimia|binge eating|body dysmorph|antidepressant|psychotropic|telepsych|substance use|addiction|overdose|bipolar|pmdd|perimenopause|burnout",
+  "topics": [
+    {
+      "name": "Deprescribing",
+      "pubmed": [
+        "((deprescribing OR \"medication discontinuation\" OR tapering) AND (antidepressant OR psychotropic OR antipsychotic OR benzodiazepine OR stimulant OR \"psychiatric medication\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "deprescribing antidepressants OR psychiatric medication",
+      "keywords": "\\bdeprescrib|\\btapering\\b|medication discontinuation|coming off (?:antidepress|stimulant|psychotropic)",
+      "agency_keywords": []
+    },
+    {
+      "name": "Perinatal Mental Health",
+      "pubmed": [
+        "((perinatal OR postpartum OR postnatal OR prenatal OR antenatal OR \"maternal mental\") AND (depression OR anxiety OR OCD OR \"mental health\") AND (treatment OR pharmacotherapy OR psychotherapy OR screening)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "perinatal OR postpartum depression treatment",
+      "keywords": "\\bperinatal\\b|\\bpostpartum\\b|\\bpostnatal\\b|maternal mental|postpartum depression|\\bzuranolone\\b|\\bbrexanolone\\b|pregnancy-related death|maternal mortality|peripartum",
+      "agency_keywords": [
+        "postpartum",
+        "perinatal",
+        "prenatal",
+        "antenatal",
+        "maternal mental",
+        "pregnancy-related death",
+        "maternal mortality",
+        "maternal death"
+      ]
+    },
+    {
+      "name": "OCD",
+      "pubmed": [
+        "((\"obsessive-compulsive\" OR OCD[Title]) AND (treatment OR SSRI OR \"exposure and response\" OR ERP OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "obsessive[- ]compulsive|\\bocd\\b",
+      "agency_keywords": [
+        "obsessive-compulsive",
+        "obsessive compulsive",
+        " ocd"
+      ]
+    },
+    {
+      "name": "ADHD",
+      "pubmed": [
+        "(ADHD[Title] AND (pharmacotherapy OR medication OR stimulant OR psychotherapy OR CBT OR management) AND (adult OR adolescent OR child OR women OR female)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])",
+        "(ADHD AND (women OR female OR perinatal OR pregnancy OR menopause OR menstrual OR perimenopause)) AND (treatment OR pharmacotherapy OR management) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "ADHD pharmacotherapy OR psychotherapy review adult OR adolescent",
+      "keywords": "\\badhd\\b|attention[- ]deficit",
+      "agency_keywords": [
+        "adhd",
+        "attention-deficit",
+        "attention deficit"
+      ]
+    },
+    {
+      "name": "Eating Disorders",
+      "pubmed": [
+        "((\"eating disorder\" OR \"anorexia nervosa\" OR \"bulimia nervosa\" OR \"binge eating\" OR \"body dysmorphic\") AND (treatment OR pharmacotherapy OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "eating disorder treatment psychotherapy OR pharmacotherapy review",
+      "keywords": "eating disorder|\\banorexia nervosa|\\bbulimia|\\bbinge eating|body dysmorph",
+      "agency_keywords": [
+        "eating disorder",
+        "anorexia",
+        "bulimia",
+        "binge eating",
+        "body dysmorph"
+      ]
+    },
+    {
+      "name": "Telepsychiatry",
+      "pubmed": [
+        "((telepsychiatry OR \"telehealth psychiatry\" OR \"virtual psychiatric\" OR \"video-based psychiatric\") AND (treatment OR medication OR psychotherapy OR effectiveness OR trial)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "telepsych|tele-?mental|telemental|video-based psych|virtual psych|digital mental health|video-based psychotherapy",
+      "agency_keywords": [
+        "telepsych",
+        "tele-mental",
+        "telemental",
+        "virtual psychiatric"
+      ]
+    },
+    {
+      "name": "Trauma",
+      "pubmed": [
+        "((PTSD[Title] OR \"post-traumatic stress\" OR \"trauma-informed\") AND (treatment OR pharmacotherapy OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": "PTSD psychotherapy OR pharmacotherapy systematic review",
+      "keywords": "\\bptsd\\b|post[- ]traumatic stress|trauma-informed|trauma focused|trauma-focused",
+      "agency_keywords": [
+        "ptsd",
+        "post-traumatic",
+        "posttraumatic",
+        "trauma-informed",
+        "trauma informed"
+      ]
+    },
+    {
+      "name": "Substance Use",
+      "pubmed": [
+        "((\"substance use disorder\" OR \"alcohol use disorder\" OR \"co-occurring\") AND (depression OR anxiety OR ADHD OR PTSD OR psychiatric) AND (treatment OR psychotherapy OR pharmacotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "substance use disorder|substance dependence|alcohol use disorder|opioid use|co-occurring|addiction treatment|problematic substance",
+      "agency_keywords": [
+        "substance use",
+        "addiction",
+        "overdose",
+        "opioid",
+        "alcohol use"
+      ]
+    },
+    {
+      "name": "Work Stress",
+      "pubmed": [
+        "((burnout OR \"occupational stress\" OR \"work-related stress\" OR \"workplace stress\") AND (anxiety OR depression OR \"mental health\") AND (intervention OR treatment OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "\\bburnout\\b|occupational stress|work(?:place|-related) stress",
+      "agency_keywords": [
+        "burnout",
+        "occupational stress",
+        "workplace stress",
+        "work-related stress"
+      ]
+    },
+    {
+      "name": "Women's Mental Health",
+      "pubmed": [
+        "((\"premenstrual dysphoric\" OR PMDD OR perimenopause OR \"menopause\" AND (depression OR anxiety OR ADHD OR mood)) AND (treatment OR pharmacotherapy OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "\\bpmdd\\b|premenstrual dysphoric|perimenopaus|\\bmenopause\\b|menstrual cycle.*(?:mood|adhd|depress|anxiety)|women'?s mental health",
+      "agency_keywords": [
+        "women's mental",
+        "pmdd",
+        "perimenopause",
+        "menopause"
+      ]
+    },
+    {
+      "name": "Combined Treatment",
+      "pubmed": [
+        "((pharmacotherapy OR medication OR antidepressant) AND (psychotherapy OR CBT OR DBT) AND (depression OR anxiety OR ADHD OR PTSD) AND (combined OR combination OR \"plus psychotherapy\")) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "combined (?:treatment|therapy)|combination therapy|psychotherapy and (?:medication|antidepressant|pharmacotherapy)|(?:medication|pharmacotherapy) and psychotherapy",
+      "agency_keywords": []
+    },
+    {
+      "name": "Child and Adolescent Psychiatry",
+      "pubmed": [
+        "((adolescent OR teen OR youth OR pediatric OR child) AND (depression OR \"major depressive\" OR anxiety) AND (treatment OR antidepressant OR psychotherapy OR CBT)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "\\badolescent|\\bpediatric\\b|children and adolescents|child and adolescent|youth mental",
+      "agency_keywords": [
+        "adolescent mental",
+        "youth mental",
+        "pediatric mental",
+        "teen depression",
+        "child mental"
+      ]
+    },
+    {
+      "name": "Depression",
+      "pubmed": [
+        "((\"major depressive\" OR \"major depression\") AND (psychotherapy OR CBT OR DBT) AND (medication OR pharmacotherapy OR antidepressant)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "\\bmajor depress|\\bdepressive disorder|\\bantidepressant|\\bdepression\\b",
+      "agency_keywords": [
+        "depression",
+        "antidepressant",
+        "major depressive",
+        "suicide",
+        "suicidal"
+      ]
+    },
+    {
+      "name": "Anxiety",
+      "pubmed": [
+        "((\"generalized anxiety\" OR \"anxiety disorder\"[Title] OR \"panic disorder\") AND (treatment OR pharmacotherapy OR CBT OR psychotherapy)) AND (Review[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] OR Randomized Controlled Trial[pt] OR Clinical Trial[pt] OR Guideline[pt] OR Practice Guideline[pt] OR Consensus Development Conference[pt])"
+      ],
+      "openalex": null,
+      "keywords": "\\banxiety disorder|\\bgeneralized anxiety|\\bpanic disorder|\\banxiety\\b",
+      "agency_keywords": [
+        "anxiety",
+        "panic disorder",
+        "generalized anxiety"
+      ]
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "NIH",
+      "url": "https://www.nih.gov/news-releases/feed.xml",
+      "type": "agency"
+    },
+    {
+      "name": "CDC Newsroom",
+      "url": "https://www2c.cdc.gov/podcasts/feed.asp?feedid=183",
+      "type": "agency"
+    },
+    {
+      "name": "CDC MMWR",
+      "url": "https://tools.cdc.gov/api/v2/resources/media/342778.rss",
+      "type": "agency"
+    },
+    {
+      "name": "WHO",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "type": "agency"
+    }
+  ],
+  "html_pages": [
+    {
+      "name": "NIH",
+      "url": "https://www.nih.gov/news-events/news-releases",
+      "type": "agency"
+    },
+    {
+      "name": "NIMH",
+      "url": "https://www.nimh.nih.gov/news/science-updates",
+      "type": "agency"
+    }
+  ],
+  "journals": {
+    "boost": [
+      "Lancet",
+      "BMJ",
+      "JAMA",
+      "Am J Psychiatry",
+      "American Journal of Psychiatry",
+      "JAACAP",
+      "J Am Acad Child",
+      "MMWR",
+      "Obstet Gynecol",
+      "NIEHS",
+      "NIMH",
+      "World Psychiatry",
+      "Mol Psychiatry",
+      "Biol Psychiatry",
+      "CNS Drugs"
+    ],
+    "allowlist": []
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:52:57-05:00",
+  "updated": "2026-11-28T15:15:11-05:00",
   "items": [
     {
       "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
@@ -18,12 +18,28 @@
       "topic": "Trauma"
     },
     {
+      "title": "Effects of aromatherapy on menopausal symptoms: a systematic review and meta-analysis",
+      "summary": "The postmenopausal period presents a significant challenge to women's health, characterised by vasomotor, psychological, and sleep disturbances. This systematic review and meta-analysis synthesised evidence on aromatherapy for menopausal symptoms.",
+      "source": "J Obstet Gynaecol",
+      "url": "https://doi.org/10.1080/01443615.2026.2723303",
+      "published": "2026-12",
+      "topic": "Depression"
+    },
+    {
       "title": "Effectiveness of cognitive behavioral therapy for postpartum depression: a systematic review and meta‑analysis",
       "summary": "Postpartum depression (PPD) affects 17.22% of women worldwide and represents a major public‑health concern. Cognitive-behavioral therapy (CBT) is a recommended intervention for PPD.",
       "source": "Psychiatry Res",
       "url": "https://doi.org/10.1016/j.psychres.2026.117471",
       "published": "2026-12",
       "topic": "Perinatal Mental Health"
+    },
+    {
+      "title": "Implementing Digital Mental Health Interventions for Children and Young People in Emergency Care Settings: Systematic Review",
+      "summary": "Emergency departments play a central role in crisis management for children and young people's (CYP) mental health. These settings face significant challenges in delivering effective support, such as shortages of mental health specialists, long waiting times, and overcrowding.",
+      "source": "JMIR Ment Health",
+      "url": "https://doi.org/10.2196/90489",
+      "published": "2026-11-26",
+      "topic": "Telepsychiatry"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -106,14 +122,6 @@
       "topic": "Depression"
     },
     {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
-    },
-    {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
       "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
       "source": "Lancet Psychiatry",
@@ -152,14 +160,6 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
-      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
-      "source": "J Am Acad Child Adolesc Psychiatry",
-      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
-      "published": "2026-02",
-      "topic": "Substance Use"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
