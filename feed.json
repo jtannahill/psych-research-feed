@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:53:35-05:00",
+  "updated": "2026-11-29T15:49:13-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -10,12 +10,12 @@
       "topic": "Telepsychiatry"
     },
     {
-      "title": "Antipsychotic Co-Initiation Versus Monotherapy Initiation for People with Acute/Exacerbated Schizophrenia Spectrum Disorders: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
-      "summary": "BACKGROUND AND Antipsychotic co-initiation is sometimes used in schizophrenia spectrum disorders to expedite treatment response, although its use remains controversial due to mixed evidence. We conducted a systematic review and meta-analysis of randomized controlled trials to evaluate the benefits and harms of antipsychotic co-initiation.",
-      "source": "CNS Drugs",
-      "url": "https://doi.org/10.1007/s40263-026-01337-1",
-      "published": "2026-11-26",
-      "topic": "Schizophrenia"
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
+      "published": "2026-12",
+      "topic": "Trauma"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -32,14 +32,6 @@
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
-      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122086",
-      "published": "2026-11-01",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -66,12 +58,12 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
-      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
-      "source": "J Child Psychol Psychiatry",
-      "url": "https://doi.org/10.1111/jcpp.70185",
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
       "published": "2026-11",
-      "topic": "FBT"
+      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
@@ -90,28 +82,28 @@
       "topic": "Depression"
     },
     {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
-    },
-    {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Comparative efficacy of non-pharmacological interventions on executive function and attentional control in children and adolescents with ADHD: a Bayesian network meta-analysis based on task-based cognitive outcomes",
+      "summary": "Attention-deficit/hyperactivity disorder (ADHD) involves measurable impairments in executive functioning and attentional control, yet the relative efficacy of non-pharmacological treatments on objective, task-based performance in pediatric samples remains uncertain. We conducted a Bayesian random-effects network meta-analysis of randomized controlled trials enrolling children and adolescents with ADHD aged 6-18 years, identified from PubMed, Embase, Web of Science, and CENTRAL between 2000 and 2025.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04331-9",
+      "published": "2026-08-21",
+      "topic": "ADHD"
+    },
+    {
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
@@ -144,14 +136,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
-      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
-      "published": "2026-06",
-      "topic": "ADHD"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -194,6 +178,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
+      "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
+      "published": "2026-04",
+      "topic": "Substance Use"
+    },
+    {
       "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
       "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
       "source": "Schizophr Bull",
@@ -218,12 +210,12 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
-      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291725103036",
-      "published": "2026-01-09",
-      "topic": "Trauma"
+      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
+      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
+      "source": "Psychother Psychosom",
+      "url": "https://doi.org/10.1159/000550633",
+      "published": "2026-01-21",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
+      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120003",
+      "published": "2025-12-15",
+      "topic": "Perinatal Mental Health"
     }
   ]
 }
