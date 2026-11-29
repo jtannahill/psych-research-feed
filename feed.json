@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:50:02-05:00",
+  "updated": "2026-11-28T19:48:41-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -42,14 +42,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Modulation of GABA and glutamate by ketamine in depression: A systematic review and meta-analysis of magnetic resonance spectroscopy studies",
-      "summary": "Disrupted excitation-inhibition (E/I) balance involving GABA and glutamate (Glu) is implicated in the pathophysiology of depression. Ketamine, an NMDA receptor antagonist with rapid antidepressant properties, may modulate this balance, yet proton magnetic resonance spectroscopy (¹H-MRS) studies report inconsistent findings regarding the direction, magnitude, and timing of neurochemical effects.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02562-4",
-      "published": "2026-11",
-      "topic": "Depression"
-    },
-    {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
       "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
       "source": "Br J Psychiatry",
@@ -90,10 +82,10 @@
       "topic": "ADHD"
     },
     {
-      "title": "Schizophrenia and accelerated ageing: systematic review and future research directions",
-      "summary": "Schizophrenia has been proposed to be a disorder of accelerated ageing, characterised by a mismatch between biological and chronological age. Evidence accumulated over the past 15 years has examined this model using molecular, neuroimaging, cognitive and epidemiological markers.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2026.10606",
+      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
+      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
       "published": "2026-10",
       "topic": "Schizophrenia"
     },
@@ -104,6 +96,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
+    },
+    {
+      "title": "Olfactory Impairment and Depression: A Systematic Review and Meta-Analysis",
+      "summary": "IMPORTANCE: Depression and olfactory impairment are both highly prevalent in older adults and associated with poor quality of life, cognitive decline, and increased mortality. Clarifying their association could identify olfactory dysfunction as a potential marker of late-life depression.",
+      "source": "JAMA Otolaryngol Head Neck Surg",
+      "url": "https://doi.org/10.1001/jamaoto.2026.1758",
+      "published": "2026-09-01",
+      "topic": "Depression"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -202,12 +202,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
-      "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
-      "published": "2026-04",
-      "topic": "Substance Use"
+      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
+      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
+      "source": "J Psychiatr Res",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
+      "published": "2026-03",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
