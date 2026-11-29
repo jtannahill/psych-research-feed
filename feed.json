@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:49:13-05:00",
+  "updated": "2026-11-29T16:55:30-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,6 +16,14 @@
       "url": "https://doi.org/10.1080/20008066.2026.2644112",
       "published": "2026-12",
       "topic": "Trauma"
+    },
+    {
+      "title": "Comparative efficacy and acceptability of antidepressants in the long-term treatment of major depressive disorder: a systematic review and network meta-analysis",
+      "summary": "Major depressive disorder carries high risks of relapse and chronicity, necessitating treatments that achieve and maintain response (sustained response). This study aimed to compare antidepressants on their ability to achieve sustained response, and on acceptability, by synthesising data from randomised controlled trials.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00326-3",
+      "published": "2026-12",
+      "topic": "Depression"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -58,14 +66,6 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
-      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02575-z",
-      "published": "2026-11",
-      "topic": "Trauma"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -74,12 +74,20 @@
       "topic": "ADHD"
     },
     {
-      "title": "Olfactory Impairment and Depression: A Systematic Review and Meta-Analysis",
-      "summary": "IMPORTANCE: Depression and olfactory impairment are both highly prevalent in older adults and associated with poor quality of life, cognitive decline, and increased mortality. Clarifying their association could identify olfactory dysfunction as a potential marker of late-life depression.",
-      "source": "JAMA Otolaryngol Head Neck Surg",
-      "url": "https://doi.org/10.1001/jamaoto.2026.1758",
+      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
+      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
+      "published": "2026-10",
+      "topic": "Schizophrenia"
+    },
+    {
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
-      "topic": "Depression"
+      "topic": "Schizophrenia"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -90,19 +98,11 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Comparative efficacy of non-pharmacological interventions on executive function and attentional control in children and adolescents with ADHD: a Bayesian network meta-analysis based on task-based cognitive outcomes",
-      "summary": "Attention-deficit/hyperactivity disorder (ADHD) involves measurable impairments in executive functioning and attentional control, yet the relative efficacy of non-pharmacological treatments on objective, task-based performance in pediatric samples remains uncertain. We conducted a Bayesian random-effects network meta-analysis of randomized controlled trials enrolling children and adolescents with ADHD aged 6-18 years, identified from PubMed, Embase, Web of Science, and CENTRAL between 2000 and 2025.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04331-9",
-      "published": "2026-08-21",
-      "topic": "ADHD"
-    },
-    {
-      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
-      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121798",
-      "published": "2026-08-15",
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
       "topic": "Bipolar Disorder"
     },
     {
@@ -136,6 +136,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
+      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
+      "published": "2026-06",
+      "topic": "ADHD"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -184,14 +192,6 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
       "published": "2026-04",
       "topic": "Substance Use"
-    },
-    {
-      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
-      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
-      "source": "Schizophr Bull",
-      "url": "https://doi.org/10.1093/schbul/sbag023",
-      "published": "2026-03-07",
-      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
