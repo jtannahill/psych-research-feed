@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:55:00-05:00",
+  "updated": "2026-11-29T13:53:14-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,14 +16,6 @@
       "url": "https://doi.org/10.1002/erv.70196",
       "published": "2026-11-17",
       "topic": "Eating Disorders"
-    },
-    {
-      "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
-      "summary": "Evidence indicates the potential efficacy of trauma-focused therapies for post-traumatic stress disorder (PTSD) in psychosis. This is the first randomized controlled trial to evaluate the superiority of Prolonged Exposure (PE), Eye Movement Desensitization and Reprocessing therapy (EMDR), and Cognitive Restructuring (CR) plus treatment as usual, compared to a waiting-list (WL) plus treatment as usual control group.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291726106291",
-      "published": "2026-11-09",
-      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -56,14 +48,6 @@
       "url": "https://doi.org/10.1097/aog.0000000000006428",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
-    },
-    {
-      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
-      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
-      "source": "J Child Psychol Psychiatry",
-      "url": "https://doi.org/10.1111/jcpp.70185",
-      "published": "2026-11",
-      "topic": "FBT"
     },
     {
       "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
@@ -106,14 +90,6 @@
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
@@ -136,6 +112,14 @@
       "url": "https://doi.org/10.1016/j.jpsychires.2025.12.039",
       "published": "2026-08",
       "topic": "OCD"
+    },
+    {
+      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
+      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04210-3",
+      "published": "2026-07-29",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -202,6 +186,14 @@
       "topic": "Substance Use"
     },
     {
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
@@ -210,20 +202,28 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
-      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
-      "source": "Acta Psychiatr Scand",
-      "url": "https://doi.org/10.1111/acps.70051",
-      "published": "2026-02",
-      "topic": "Geriatric Psychiatry"
-    },
-    {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
       "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
       "source": "J Am Acad Child Adolesc Psychiatry",
       "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
       "published": "2026-02",
       "topic": "Substance Use"
+    },
+    {
+      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
+      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
+      "source": "Psychother Psychosom",
+      "url": "https://doi.org/10.1159/000550633",
+      "published": "2026-01-21",
+      "topic": "Combined Treatment"
+    },
+    {
+      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
+      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291725103036",
+      "published": "2026-01-09",
+      "topic": "Trauma"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
