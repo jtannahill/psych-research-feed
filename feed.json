@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:47:27-05:00",
+  "updated": "2026-11-30T22:47:28-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -10,12 +10,12 @@
       "topic": "Telepsychiatry"
     },
     {
-      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
-      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2644112",
-      "published": "2026-12",
-      "topic": "Trauma"
+      "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study",
+      "summary": "Treatment-resistant depression (TRD) is associated with substantial clinical and socioeconomic burden. Intranasal esketamine has shown efficacy for TRD in clinical trials and real-world studies.",
+      "source": "European Psychiatry",
+      "url": "https://doi.org/10.1192/j.eurpsy.2026.12286",
+      "published": "2026-11-27",
+      "topic": "Psychopharmacology"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -66,28 +66,12 @@
       "topic": "ADHD"
     },
     {
-      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
-      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
-      "published": "2026-09-01",
-      "topic": "Schizophrenia"
-    },
-    {
       "title": "Olfactory Impairment and Depression: A Systematic Review and Meta-Analysis",
       "summary": "IMPORTANCE: Depression and olfactory impairment are both highly prevalent in older adults and associated with poor quality of life, cognitive decline, and increased mortality. Clarifying their association could identify olfactory dysfunction as a potential marker of late-life depression.",
       "source": "JAMA Otolaryngol Head Neck Surg",
       "url": "https://doi.org/10.1001/jamaoto.2026.1758",
       "published": "2026-09-01",
       "topic": "Depression"
-    },
-    {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -112,6 +96,14 @@
       "url": "https://doi.org/10.1007/s44470-026-00125-4",
       "published": "2026-08-03",
       "topic": "Insomnia"
+    },
+    {
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
+      "published": "2026-08",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) and International College of Obsessive-Compulsive Spectrum Disorders (ICOCS) 2025 international guidelines for the management of patients with obsessive-compulsive disorder",
@@ -168,6 +160,14 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121275",
       "published": "2026-05-15",
       "topic": "Anxiety"
+    },
+    {
+      "title": "Personalized fMRI-Guided TMS Targeting the Threat Neurocircuitry in PTSD: A Randomized Clinical Trial",
+      "summary": "Transcranial magnetic stimulation (TMS) has shown promise in reducing posttraumatic stress disorder (PTSD) symptoms, with varied clinical results. A mechanistic understanding is needed to personalize treatment and improve response rates.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20250749",
+      "published": "2026-05-01",
+      "topic": "Trauma"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
