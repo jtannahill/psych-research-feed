@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:50:32-05:00",
+  "updated": "2026-12-01T03:54:40-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -42,14 +42,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
-      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122086",
-      "published": "2026-11-01",
-      "topic": "Perinatal Mental Health"
-    },
-    {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
       "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
       "source": "Br J Psychiatry",
@@ -90,6 +82,14 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
@@ -106,6 +106,14 @@
       "topic": "Bipolar Disorder"
     },
     {
+      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
+      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04334-6",
+      "published": "2026-08-06",
+      "topic": "Anxiety"
+    },
+    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
@@ -114,12 +122,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
-      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "title": "Clinical Phenomenology of Bipolar Disorder With Substance Use Disorders: A Systematic Review",
+      "summary": "Bipolar disorder (BD) frequently co-occurs with substance use disorders (SUDs), including alcohol, cannabis, tobacco, stimulants, and opioids. Comorbid SUDs can worsen the clinical presentation of BD, contributing to more severe mood episodes, rapid cycling, and poorer recovery outcomes.",
       "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70135",
+      "url": "https://doi.org/10.1111/bdi.70132",
       "published": "2026-08",
-      "topic": "Bipolar Disorder"
+      "topic": "Substance Use"
     },
     {
       "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) and International College of Obsessive-Compulsive Spectrum Disorders (ICOCS) 2025 international guidelines for the management of patients with obsessive-compulsive disorder",
@@ -128,14 +136,6 @@
       "url": "https://doi.org/10.1016/j.jpsychires.2025.12.039",
       "published": "2026-08",
       "topic": "OCD"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -170,14 +170,6 @@
       "topic": "Psychopharmacology"
     },
     {
-      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
-      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121275",
-      "published": "2026-05-15",
-      "topic": "Anxiety"
-    },
-    {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
       "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
       "source": "J Affect Disord",
@@ -194,14 +186,6 @@
       "topic": "Insomnia"
     },
     {
-      "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
-      "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
-      "published": "2026-04",
-      "topic": "Substance Use"
-    },
-    {
       "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
       "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
       "source": "Schizophr Bull",
@@ -216,6 +200,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
+      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120003",
+      "published": "2025-12-15",
+      "topic": "Perinatal Mental Health"
     }
   ]
 }
