@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:50:44-05:00",
+  "updated": "2026-11-30T19:52:24-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,6 +8,22 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
+    },
+    {
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
+      "published": "2026-12",
+      "topic": "Trauma"
+    },
+    {
+      "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study",
+      "summary": "Treatment-resistant depression (TRD) is associated with substantial clinical and socioeconomic burden. Intranasal esketamine has shown efficacy for TRD in clinical trials and real-world studies.",
+      "source": "European Psychiatry",
+      "url": "https://doi.org/10.1192/j.eurpsy.2026.12286",
+      "published": "2026-11-27",
+      "topic": "Psychopharmacology"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -82,14 +98,6 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
@@ -122,12 +130,12 @@
       "topic": "Geriatric Psychiatry"
     },
     {
-      "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
-      "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
-      "published": "2026-07-01",
-      "topic": "DBT"
+      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
+      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
+      "published": "2026-07",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -146,6 +154,14 @@
       "topic": "Depression"
     },
     {
+      "title": "Effectiveness of 13-week dialectical behavior therapy skills training for non-suicidal self-injury: a multi-center randomized clinical trial in China",
+      "summary": "Dialectical behavior therapy skills training (DBT-ST) has received empirical evidence for treating non-suicidal self-injury (NSSI). However, its effectiveness in Chinese contexts remains understudied.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726104553",
+      "published": "2026-05-28",
+      "topic": "DBT"
+    },
+    {
       "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
       "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
       "source": "J Affect Disord",
@@ -160,14 +176,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121275",
       "published": "2026-05-15",
       "topic": "Anxiety"
-    },
-    {
-      "title": "Personalized fMRI-Guided TMS Targeting the Threat Neurocircuitry in PTSD: A Randomized Clinical Trial",
-      "summary": "Transcranial magnetic stimulation (TMS) has shown promise in reducing posttraumatic stress disorder (PTSD) symptoms, with varied clinical results. A mechanistic understanding is needed to personalize treatment and improve response rates.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20250749",
-      "published": "2026-05-01",
-      "topic": "Trauma"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
@@ -208,14 +216,6 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
-      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
-      "source": "J Am Acad Child Adolesc Psychiatry",
-      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
-      "published": "2026-02",
-      "topic": "Substance Use"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
