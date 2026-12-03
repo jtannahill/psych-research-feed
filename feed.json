@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:53:27-05:00",
+  "updated": "2026-12-03T01:52:12-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -90,20 +90,20 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
