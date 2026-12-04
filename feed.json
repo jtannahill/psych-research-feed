@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:48:54-05:00",
+  "updated": "2026-12-04T10:48:33-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,14 +16,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.122289",
       "published": "2026-12-01",
       "topic": "Depression"
-    },
-    {
-      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
-      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2644112",
-      "published": "2026-12",
-      "topic": "Trauma"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -74,22 +66,6 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
-      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
-      "source": "J Child Psychol Psychiatry",
-      "url": "https://doi.org/10.1111/jcpp.70185",
-      "published": "2026-11",
-      "topic": "FBT"
-    },
-    {
-      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
-      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02575-z",
-      "published": "2026-11",
-      "topic": "Trauma"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -122,11 +98,11 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
       "topic": "Bipolar Disorder"
     },
     {
@@ -210,6 +186,14 @@
       "topic": "Substance Use"
     },
     {
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
@@ -226,6 +210,14 @@
       "topic": "Substance Use"
     },
     {
+      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
+      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291725103036",
+      "published": "2026-01-09",
+      "topic": "Trauma"
+    },
+    {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
       "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
       "source": "Obstet Gynecol",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
+      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120003",
+      "published": "2025-12-15",
+      "topic": "Perinatal Mental Health"
     }
   ]
 }
