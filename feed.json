@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:51:35-05:00",
+  "updated": "2026-12-04T16:47:09-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -10,6 +10,22 @@
       "topic": "Telepsychiatry"
     },
     {
+      "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
+      "summary": "Young adulthood is a high-risk period for major depressive disorder (MDD) onset yet is underrepresented in prevention research. This systematic review and meta-analysis examined the effectiveness of psychosocial preventive interventions in adults aged 18-25 years, focusing on symptom reduction, medium- and long-term effects, and MDD onset.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122289",
+      "published": "2026-12-01",
+      "topic": "Depression"
+    },
+    {
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
+      "published": "2026-12",
+      "topic": "Trauma"
+    },
+    {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
       "summary": "Obsessive-compulsive disorder (OCD) is one of the common mental disorders globally. However, there are limited studies on the prevalence of OCD and four other disorders categorized under obsessive-compulsive and related disorders, namely, hoarding disorder, excoriation disorder, body dysmorphic disorder, and trichotillomania.",
       "source": "Am J Psychiatry",
@@ -18,28 +34,12 @@
       "topic": "OCD"
     },
     {
-      "title": "Clinical guidance on the use of esketamine nasal spray for patients with treatment resistant depression: A European Delphi consensus report",
-      "summary": "Esketamine nasal spray (NS) is an established treatment for patients with treatment resistant depression (TRD). To further optimise real-world outcomes, consensus is needed regarding strategies to enhance patient outcomes and decision-making factors for pivotal timepoints in esketamine NS treatment.",
-      "source": "Eur Neuropsychopharmacol",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.112907",
-      "published": "2026-12",
-      "topic": "Depression"
-    },
-    {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
       "summary": "Eating disorders (EDs) have wide-ranging behavioural, psychological, and physical consequences. Low remission rates highlight the need for effective interventions, such as exercise.",
       "source": "European Eating Disorders Review",
       "url": "https://doi.org/10.1002/erv.70196",
       "published": "2026-11-17",
       "topic": "Eating Disorders"
-    },
-    {
-      "title": "Resistance exercise training compared to a low-intensity sham for depressive symptoms in young women with analogue generalized anxiety disorder: A randomized controlled trial",
-      "summary": "This randomized controlled trial (RCT) quantified the effects of resistance exercise training (RET) compared to low-intensity sham RET attention-control (SHAM) on depressive symptoms among young women (18-40y) with analogue Generalized Anxiety Disorder (AGAD).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122228",
-      "published": "2026-11-15",
-      "topic": "Anxiety"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -98,14 +98,6 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
@@ -128,6 +120,14 @@
       "url": "https://doi.org/10.1038/s41398-026-04210-3",
       "published": "2026-07-29",
       "topic": "Geriatric Psychiatry"
+    },
+    {
+      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
+      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
+      "published": "2026-07",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -160,6 +160,14 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121257",
       "published": "2026-05-15",
       "topic": "Psychopharmacology"
+    },
+    {
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "published": "2026-05-15",
+      "topic": "Anxiety"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
@@ -208,14 +216,6 @@
       "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
       "published": "2026-02",
       "topic": "Substance Use"
-    },
-    {
-      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
-      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291725103036",
-      "published": "2026-01-09",
-      "topic": "Trauma"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
