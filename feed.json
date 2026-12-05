@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:55:12-05:00",
+  "updated": "2026-12-05T00:53:17-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,6 +16,14 @@
       "url": "https://doi.org/10.1016/j.jad.2026.122289",
       "published": "2026-12-01",
       "topic": "Depression"
+    },
+    {
+      "title": "Serial Ketamine Infusions for Treatment-Resistant Bipolar Depression: A Randomized Clinical Trial",
+      "summary": "IMPORTANCE: Antidepressant efficacy of intravenous (IV) ketamine has been demonstrated in major depressive disorder; however, the efficacy and safety of ketamine for bipolar depression remain largely unknown, with limited data available in this specific population. To evaluate the efficacy, safety, and tolerability of adjunctive IV ketamine compared with midazolam for treatment-resistant bipolar I or II depression (TRBD).",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.2658",
+      "published": "2026-12-01",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
@@ -74,20 +82,20 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
-    },
-    {
-      "title": "Effects of ketamine on sleep and circadian rhythmicity in major depressive disorder and bipolar disorder: A systematic review",
-      "summary": "Ketamine, including its enantiomers (S)-ketamine (esketamine) and (R)-ketamine (arketamine), has demonstrated rapid antidepressant effects in major depressive disorder (MDD) and bipolar disorder (BD), yet clinical responses vary widely, highlighting the need to identify mechanisms underlying treatment efficacy and related potential predictors.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121915",
-      "published": "2026-09-15",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -120,6 +128,14 @@
       "url": "https://doi.org/10.1111/bdi.70135",
       "published": "2026-08",
       "topic": "Bipolar Disorder"
+    },
+    {
+      "title": "Clinical Phenomenology of Bipolar Disorder With Substance Use Disorders: A Systematic Review",
+      "summary": "Bipolar disorder (BD) frequently co-occurs with substance use disorders (SUDs), including alcohol, cannabis, tobacco, stimulants, and opioids. Comorbid SUDs can worsen the clinical presentation of BD, contributing to more severe mood episodes, rapid cycling, and poorer recovery outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70132",
+      "published": "2026-08",
+      "topic": "Substance Use"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
@@ -186,14 +202,6 @@
       "topic": "Insomnia"
     },
     {
-      "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
-      "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
-      "published": "2026-04",
-      "topic": "Substance Use"
-    },
-    {
       "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
       "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
       "source": "Schizophr Bull",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
