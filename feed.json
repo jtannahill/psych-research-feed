@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:49:13-05:00",
+  "updated": "2026-12-05T05:53:12-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -98,20 +98,20 @@
       "topic": "Work Stress"
     },
     {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
       "url": "https://doi.org/10.1007/s44470-026-00125-4",
       "published": "2026-08-03",
       "topic": "Insomnia"
-    },
-    {
-      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
-      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70135",
-      "published": "2026-08",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
