@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:47:44-05:00",
+  "updated": "2026-12-05T16:53:52-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -10,12 +10,12 @@
       "topic": "Telepsychiatry"
     },
     {
-      "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
-      "summary": "Young adulthood is a high-risk period for major depressive disorder (MDD) onset yet is underrepresented in prevention research. This systematic review and meta-analysis examined the effectiveness of psychosocial preventive interventions in adults aged 18-25 years, focusing on symptom reduction, medium- and long-term effects, and MDD onset.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122289",
-      "published": "2026-12-01",
-      "topic": "Depression"
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
+      "published": "2026-12",
+      "topic": "Trauma"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -42,14 +42,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
-      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122086",
-      "published": "2026-11-01",
-      "topic": "Perinatal Mental Health"
-    },
-    {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
       "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
       "source": "Br J Psychiatry",
@@ -74,6 +66,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -82,12 +82,20 @@
       "topic": "ADHD"
     },
     {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
+      "topic": "Schizophrenia"
+    },
+    {
+      "title": "Olfactory Impairment and Depression: A Systematic Review and Meta-Analysis",
+      "summary": "IMPORTANCE: Depression and olfactory impairment are both highly prevalent in older adults and associated with poor quality of life, cognitive decline, and increased mortality. Clarifying their association could identify olfactory dysfunction as a potential marker of late-life depression.",
+      "source": "JAMA Otolaryngol Head Neck Surg",
+      "url": "https://doi.org/10.1001/jamaoto.2026.1758",
+      "published": "2026-09-01",
+      "topic": "Depression"
     },
     {
       "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
@@ -106,20 +114,20 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
       "url": "https://doi.org/10.1007/s44470-026-00125-4",
       "published": "2026-08-03",
       "topic": "Insomnia"
+    },
+    {
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
+      "published": "2026-08",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "Effects of EMDR vs. waiting list for adults with post-traumatic stress disorder: A systematic review and meta-analysis of randomized controlled trials",
-      "summary": "Posttraumatic Stress Disorder (PTSD) is a prevalent mental health condition that can significantly impair quality of life. Eye Movement Desensitization and Reprocessing (EMDR) has been proposed as a psychotherapeutic intervention for PTSD, yet its effects remain debated.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120134",
-      "published": "2026-01-01",
-      "topic": "Trauma"
     }
   ]
 }
