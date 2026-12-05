@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:53:56-05:00",
+  "updated": "2026-12-04T23:55:12-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -82,6 +82,14 @@
       "topic": "ADHD"
     },
     {
+      "title": "Effects of ketamine on sleep and circadian rhythmicity in major depressive disorder and bipolar disorder: A systematic review",
+      "summary": "Ketamine, including its enantiomers (S)-ketamine (esketamine) and (R)-ketamine (arketamine), has demonstrated rapid antidepressant effects in major depressive disorder (MDD) and bipolar disorder (BD), yet clinical responses vary widely, highlighting the need to identify mechanisms underlying treatment efficacy and related potential predictors.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121915",
+      "published": "2026-09-15",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
@@ -96,14 +104,6 @@
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
-    },
-    {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
