@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:47:03-05:00",
+  "updated": "2026-12-05T23:48:58-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -82,12 +82,28 @@
       "topic": "Perinatal Mental Health"
     },
     {
+      "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
+      "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
+      "published": "2026-10",
+      "topic": "ADHD"
+    },
+    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
+    },
+    {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -98,11 +114,11 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
-      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121798",
-      "published": "2026-08-15",
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
       "topic": "Bipolar Disorder"
     },
     {
@@ -138,14 +154,6 @@
       "topic": "Geriatric Psychiatry"
     },
     {
-      "title": "Dual benefit of esketamine-based opioid-free anesthesia on postoperative pain and mental health outcomes in patients undergoing bariatric surgery: a randomized controlled trial",
-      "summary": "Patients with morbid obesity are at a high risk of comorbid depressive and anxiety symptoms. While bariatric surgery is an effective treatment, conventional opioid-based anesthesia carries significant perioperative risks.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04241-w",
-      "published": "2026-07-23",
-      "topic": "Psychopharmacology"
-    },
-    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
@@ -168,14 +176,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250641",
       "published": "2026-06-01",
       "topic": "Depression"
-    },
-    {
-      "title": "Systematic Review and Meta-Analysis of Mood Stabilizers in the Treatment of Adolescent Patients With Nonsuicidal Self-Injury in China",
-      "summary": "Nonsuicidal self-injury (NSSI) refers to deliberate, repeated acts of damaging one's own body tissue without suicidal intent. The aim of this systematic review and meta-analysis was to explore the effectiveness of mood stabilizers in treating depressive adolescent patients with NSSI in China.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.25r16158",
-      "published": "2026-05-18",
-      "topic": "Child and Adolescent Psychiatry"
     },
     {
       "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
@@ -226,20 +226,20 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
-      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
-      "source": "J Am Acad Child Adolesc Psychiatry",
-      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
-      "published": "2026-02",
-      "topic": "Substance Use"
-    },
-    {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
       "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
       "source": "Obstet Gynecol",
       "url": "https://doi.org/10.1097/aog.0000000000006093",
       "published": "2026-01-01",
       "topic": "Perinatal Mental Health"
+    },
+    {
+      "title": "Efficacy and safety of transcranial magnetic stimulation in the treatment of children, adolescents and young adults with depression: A meta-analysis of randomized controlled trials",
+      "summary": "Depression among young populations remains a major public health concern with limited treatment options. While repeated transcranial magnetic stimulation (rTMS) benefits adults with depression, its efficacy and safety in younger populations are unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120132",
+      "published": "2026-01-01",
+      "topic": "Child and Adolescent Psychiatry"
     }
   ]
 }
