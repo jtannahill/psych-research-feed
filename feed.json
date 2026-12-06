@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:48:05-05:00",
+  "updated": "2026-12-06T08:46:50-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,6 +8,14 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
+    },
+    {
+      "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
+      "summary": "Young adulthood is a high-risk period for major depressive disorder (MDD) onset yet is underrepresented in prevention research. This systematic review and meta-analysis examined the effectiveness of psychosocial preventive interventions in adults aged 18-25 years, focusing on symptom reduction, medium- and long-term effects, and MDD onset.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122289",
+      "published": "2026-12-01",
+      "topic": "Depression"
     },
     {
       "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
@@ -26,14 +34,6 @@
       "topic": "OCD"
     },
     {
-      "title": "Comparative efficacy and tolerability of pharmacological interventions for the acute treatment of obsessive-compulsive disorder across the lifespan: a systematic review and network meta-analysis",
-      "summary": "Pharmacological treatment is recommended for obsessive-compulsive disorder. Several options are available, yet little is known on comparative effects of individual medications.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00328-7",
-      "published": "2026-12",
-      "topic": "OCD"
-    },
-    {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
       "summary": "Eating disorders (EDs) have wide-ranging behavioural, psychological, and physical consequences. Low remission rates highlight the need for effective interventions, such as exercise.",
       "source": "European Eating Disorders Review",
@@ -48,6 +48,14 @@
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
+      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122086",
+      "published": "2026-11-01",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -90,28 +98,12 @@
       "topic": "CBT"
     },
     {
-      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
-      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
-      "published": "2026-09-04",
-      "topic": "Depression"
-    },
-    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
-    },
-    {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -208,6 +200,14 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
       "published": "2026-04",
       "topic": "Substance Use"
+    },
+    {
+      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
+      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
+      "source": "J Psychiatr Res",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
+      "published": "2026-03",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
