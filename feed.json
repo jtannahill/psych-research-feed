@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:46:20-05:00",
+  "updated": "2026-12-07T00:49:07-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -32,14 +32,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
-    },
-    {
-      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
-      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
-      "source": "Behav Res Ther",
-      "url": "https://doi.org/10.1016/j.brat.2026.105187",
-      "published": "2026-12",
-      "topic": "FBT"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -96,6 +88,14 @@
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
+    },
+    {
+      "title": "Long-term efficacy of cognitive behavioural therapy for insomnia (CBT-I) on depressive symptoms: A systematic review and meta-analysis of randomised controlled trials",
+      "summary": "Depressive symptoms are common in individuals with persistent insomnia. Previous meta-analyses of randomised controlled trials (RCTs) showed that cognitive behavioural therapy for insomnia (CBT-I) can reduce depressive symptoms at post-treatment.",
+      "source": "Sleep Med Rev",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102339",
+      "published": "2026-10",
+      "topic": "CBT"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -202,12 +202,12 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
-      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
-      "published": "2026-03",
-      "topic": "Combined Treatment"
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
