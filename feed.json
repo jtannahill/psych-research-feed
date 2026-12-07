@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:46:31-05:00",
+  "updated": "2026-12-07T04:49:47-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -82,20 +82,20 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
-    },
-    {
-      "title": "Long-term efficacy of cognitive behavioural therapy for insomnia (CBT-I) on depressive symptoms: A systematic review and meta-analysis of randomised controlled trials",
-      "summary": "Depressive symptoms are common in individuals with persistent insomnia. Previous meta-analyses of randomised controlled trials (RCTs) showed that cognitive behavioural therapy for insomnia (CBT-I) can reduce depressive symptoms at post-treatment.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102339",
-      "published": "2026-10",
-      "topic": "CBT"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -114,20 +114,20 @@
       "topic": "Work Stress"
     },
     {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
       "url": "https://doi.org/10.1007/s44470-026-00125-4",
       "published": "2026-08-03",
       "topic": "Insomnia"
-    },
-    {
-      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
-      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70135",
-      "published": "2026-08",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
