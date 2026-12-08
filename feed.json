@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:47:06-05:00",
+  "updated": "2026-12-07T23:53:41-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -18,20 +18,12 @@
       "topic": "Depression"
     },
     {
-      "title": "Non-pharmacological augmentation of trauma-focused psychotherapy for PTSD: a systematic review and meta-analysis",
-      "summary": "Trauma-focused psychotherapies (TFPs) effectively treat post-traumatic stress disorder (PTSD), yet patients show variable response or discontinue treatment. Numerous augmentation strategies have been developed to address these barriers, but the field lacks a framework that extends beyond mechanistic categories as well as a meta-analytic synthesis of their effects.",
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
       "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2745500",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
       "published": "2026-12",
       "topic": "Trauma"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -40,6 +32,14 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
+    },
+    {
+      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
+      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
+      "source": "Behav Res Ther",
+      "url": "https://doi.org/10.1016/j.brat.2026.105187",
+      "published": "2026-12",
+      "topic": "FBT"
     },
     {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
@@ -58,14 +58,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
-      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2025.10431",
-      "published": "2026-11",
-      "topic": "Suicide Prevention"
-    },
-    {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
       "summary": "Perimenopause is a clinically heterogeneous stage of reproductive aging with unique physiology distinct from menopause. It is variably defined, lacks specific guidelines or practice recommendations, and can be challenging for clinicians to manage.",
       "source": "Obstet Gynecol",
@@ -82,6 +74,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -90,12 +90,12 @@
       "topic": "ADHD"
     },
     {
-      "title": "Vornorexant versus lemborexant for insomnia disorder: a systematic review and network meta-analysis",
-      "summary": "This frequentist network meta-analysis was conducted to compare vornorexant (VOR) and lemborexant (LEM) in terms of efficacy, tolerability, and safety outcomes in adults with insomnia disorder. Efficacy outcomes evaluated at weeks 1 and 2 included subjective time to sleep onset (sTSO), which served as the primary outcome at week 2, as well as subjective total sleep time (sTST), subjective wake after sleep onset (sWASO), and subjective sleep efficiency.",
-      "source": "Int J Neuropsychopharmacol",
-      "url": "https://doi.org/10.1093/ijnp/pyag047",
-      "published": "2026-09-01",
-      "topic": "Insomnia"
+      "title": "Comparing lithium and valproate in reducing suicide risk: A territory-wide retrospective cohort study with pairwise and network meta-analysis",
+      "summary": "Direct clinical comparisons between lithium and valproate for suicide prevention remain limited and inconclusive. We aimed to evaluate their effectiveness of suicide prevention using a retrospective cohort study and meta-analysis.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726105881",
+      "published": "2026-09-21",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -106,14 +106,6 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
@@ -122,20 +114,20 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
+      "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
+      "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-026-00125-4",
+      "published": "2026-08-03",
+      "topic": "Insomnia"
     },
     {
-      "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) and International College of Obsessive-Compulsive Spectrum Disorders (ICOCS) 2025 international guidelines for the management of patients with obsessive-compulsive disorder",
-      "summary": "As a joint effort by the Canadian Network for Mood and Anxiety Treatments (CANMAT) and the International College of Obsessive-Compulsive Spectrum Disorders (ICOCS), these treatment guidelines provide an up-to-date synthesis of published literature on the efficacy, safety, and tolerability of the range of interventions available for the management of obsessive-compulsive disorder (OCD) across the lifespan.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2025.12.039",
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
       "published": "2026-08",
-      "topic": "OCD"
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
@@ -178,11 +170,11 @@
       "topic": "Psychopharmacology"
     },
     {
-      "title": "The effects of Omega-3 supplementation on stress, anxiety, depression, sleep quality, and everyday memory in individuals with psychological distress: A randomized, double-blind, placebo-controlled trial",
-      "summary": "BACKGROUND/Psychological stress, anxiety, depression, memory impairment, and poor sleep quality are prevalent issues that affect individuals' quality of life and overall health. Omega-3 polyunsaturated fatty acids (PUFAs) have been suggested to have mood-regulating effects.",
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
       "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121055",
-      "published": "2026-04-15",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "published": "2026-05-15",
       "topic": "Anxiety"
     },
     {
@@ -192,6 +184,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.121107",
       "published": "2026-04-15",
       "topic": "CBT"
+    },
+    {
+      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-025-00038-8",
+      "published": "2026-04-13",
+      "topic": "Insomnia"
     },
     {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
@@ -218,6 +218,14 @@
       "topic": "Deprescribing"
     },
     {
+      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
+      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
+      "source": "J Am Acad Child Adolesc Psychiatry",
+      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
+      "published": "2026-02",
+      "topic": "Substance Use"
+    },
+    {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
       "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
       "source": "Obstet Gynecol",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
