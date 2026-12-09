@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:48:46-05:00",
+  "updated": "2026-12-09T05:51:45-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,14 +34,6 @@
       "topic": "OCD"
     },
     {
-      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
-      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
-      "source": "Psychother Psychosom",
-      "url": "https://doi.org/10.1159/000550633",
-      "published": "2026-11-30",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
       "summary": "Eating disorders (EDs) have wide-ranging behavioural, psychological, and physical consequences. Low remission rates highlight the need for effective interventions, such as exercise.",
       "source": "European Eating Disorders Review",
@@ -56,6 +48,14 @@
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
+      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
+      "source": "Br J Psychiatry",
+      "url": "https://doi.org/10.1192/bjp.2025.10431",
+      "published": "2026-11",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -90,14 +90,6 @@
       "topic": "ADHD"
     },
     {
-      "title": "Comparing lithium and valproate in reducing suicide risk: A territory-wide retrospective cohort study with pairwise and network meta-analysis",
-      "summary": "Direct clinical comparisons between lithium and valproate for suicide prevention remain limited and inconclusive. We aimed to evaluate their effectiveness of suicide prevention using a retrospective cohort study and meta-analysis.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291726105881",
-      "published": "2026-09-21",
-      "topic": "Suicide Prevention"
-    },
-    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
@@ -106,12 +98,28 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
@@ -216,14 +224,6 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
-      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
-      "source": "J Am Acad Child Adolesc Psychiatry",
-      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
-      "published": "2026-02",
-      "topic": "Substance Use"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
