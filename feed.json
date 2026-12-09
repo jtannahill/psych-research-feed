@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:50:32-05:00",
+  "updated": "2026-12-09T16:54:52-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -24,14 +24,6 @@
       "url": "https://doi.org/10.1080/20008066.2026.2644112",
       "published": "2026-12",
       "topic": "Trauma"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -90,14 +82,6 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
-      "summary": "Acute bipolar depression poses a significant burden and socioeconomic costs. We investigated the comparative efficacy/response/acceptability of pharmacological interventions for acute bipolar depression, considering dose effects across different age groups.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122160",
-      "published": "2026-11-01",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "ACOG Clinical Practice Guideline: Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms",
       "summary": "To provide evidence-based recommendations for the management of vasomotor, sleep, and mood symptoms related to spontaneous menopause and induced menopause (at or beyond age 40 years). TARGET POPULATION: Perimenopausal and postmenopausal individuals assigned female sex at birth (ie, women, transgender men, and gender-diverse individuals) with vasomotor, sleep, and mood symptoms related to spontaneous or induced menopause.",
       "source": "Obstet Gynecol",
@@ -114,11 +98,19 @@
       "topic": "Trauma"
     },
     {
-      "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
-      "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
-      "source": "Eur Neuropsychopharmacol",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
-      "published": "2026-10",
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
+    },
+    {
+      "title": "Mortality Among People With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis",
+      "summary": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is associated with adverse life outcomes and increased mortality. Clarifying the magnitude of mortality risks using international data and the potential association between medication and mortality is essential to inform clinical care and motivate public health strategies to address mortality.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.39448",
+      "published": "2026-10-01",
       "topic": "ADHD"
     },
     {
@@ -146,6 +138,14 @@
       "topic": "Anxiety"
     },
     {
+      "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
+      "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-026-00125-4",
+      "published": "2026-08-03",
+      "topic": "Insomnia"
+    },
+    {
       "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
       "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
       "source": "Bipolar Disord",
@@ -170,14 +170,6 @@
       "topic": "DBT"
     },
     {
-      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
-      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
-      "published": "2026-06",
-      "topic": "ADHD"
-    },
-    {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
       "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
       "source": "Am J Psychiatry",
@@ -200,6 +192,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.121107",
       "published": "2026-04-15",
       "topic": "CBT"
+    },
+    {
+      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-025-00038-8",
+      "published": "2026-04-13",
+      "topic": "Insomnia"
     },
     {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
