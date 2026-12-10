@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:48:55-05:00",
+  "updated": "2026-12-10T12:48:41-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -32,14 +32,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
-    },
-    {
-      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
-      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
-      "source": "Behav Res Ther",
-      "url": "https://doi.org/10.1016/j.brat.2026.105187",
-      "published": "2026-12",
-      "topic": "FBT"
     },
     {
       "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
@@ -138,6 +130,14 @@
       "topic": "Work Stress"
     },
     {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
       "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
       "source": "Transl Psychiatry",
@@ -162,6 +162,14 @@
       "topic": "Geriatric Psychiatry"
     },
     {
+      "title": "Dual benefit of esketamine-based opioid-free anesthesia on postoperative pain and mental health outcomes in patients undergoing bariatric surgery: a randomized controlled trial",
+      "summary": "Patients with morbid obesity are at a high risk of comorbid depressive and anxiety symptoms. While bariatric surgery is an effective treatment, conventional opioid-based anesthesia carries significant perioperative risks.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04241-w",
+      "published": "2026-07-23",
+      "topic": "Psychopharmacology"
+    },
+    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
@@ -176,14 +184,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250641",
       "published": "2026-06-01",
       "topic": "Depression"
-    },
-    {
-      "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
-      "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121257",
-      "published": "2026-05-15",
-      "topic": "Psychopharmacology"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
