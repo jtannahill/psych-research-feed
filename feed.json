@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:49:00-05:00",
+  "updated": "2026-12-10T09:55:13-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,6 +34,14 @@
       "topic": "OCD"
     },
     {
+      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
+      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
+      "source": "Behav Res Ther",
+      "url": "https://doi.org/10.1016/j.brat.2026.105187",
+      "published": "2026-12",
+      "topic": "FBT"
+    },
+    {
       "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
       "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
       "source": "Psychother Psychosom",
@@ -48,14 +56,6 @@
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
-      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122086",
-      "published": "2026-11-01",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -114,6 +114,14 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
+      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70179",
+      "published": "2026-09",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
@@ -130,12 +138,12 @@
       "topic": "Anxiety"
     },
     {
-      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
-      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70135",
-      "published": "2026-08",
-      "topic": "Bipolar Disorder"
+      "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
+      "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-026-00125-4",
+      "published": "2026-08-03",
+      "topic": "Insomnia"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
@@ -146,20 +154,20 @@
       "topic": "Geriatric Psychiatry"
     },
     {
+      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
+      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
+      "published": "2026-07",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "Predictors and moderators of treatment outcomes from cognitive behavioural interventions for insomnia in adults: A systematic review",
-      "summary": "Insomnia is a heterogeneous disorder, for which cognitive behavioural therapy for insomnia (CBT-I) is the recommended first-line treatment. However, CBT-I is not effective for all patients.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102269",
-      "published": "2026-06",
-      "topic": "Insomnia"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -192,14 +200,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.121107",
       "published": "2026-04-15",
       "topic": "CBT"
-    },
-    {
-      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
-      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
-      "source": "J Clin Sleep Med",
-      "url": "https://doi.org/10.1007/s44470-025-00038-8",
-      "published": "2026-04-13",
-      "topic": "Insomnia"
     },
     {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
