@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:49:31-05:00",
+  "updated": "2026-12-10T05:49:29-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -42,14 +42,6 @@
       "topic": "Combined Treatment"
     },
     {
-      "title": "Effects of Exercise Interventions on Behavioural, Psychological, and Physical Outcomes Across Eating Disorders: A Systematic Review and Three‐Level Meta‐Analysis of Randomized Controlled Trials",
-      "summary": "Eating disorders (EDs) have wide-ranging behavioural, psychological, and physical consequences. Low remission rates highlight the need for effective interventions, such as exercise.",
-      "source": "European Eating Disorders Review",
-      "url": "https://doi.org/10.1002/erv.70196",
-      "published": "2026-11-17",
-      "topic": "Eating Disorders"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -82,11 +74,27 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
+      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
+      "source": "CDC MMWR",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
+      "published": "2026-10-13",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
+      "topic": "ADHD"
+    },
+    {
+      "title": "Mortality Among People With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis",
+      "summary": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is associated with adverse life outcomes and increased mortality. Clarifying the magnitude of mortality risks using international data and the potential association between medication and mortality is essential to inform clinical care and motivate public health strategies to address mortality.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.39448",
+      "published": "2026-10-01",
       "topic": "ADHD"
     },
     {
@@ -114,14 +122,6 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
       "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
       "source": "Transl Psychiatry",
@@ -138,6 +138,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
+      "published": "2026-08",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
       "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
       "source": "Transl Psychiatry",
@@ -152,14 +160,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
-      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
-      "published": "2026-06",
-      "topic": "ADHD"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -218,6 +218,14 @@
       "topic": "Deprescribing"
     },
     {
+      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
+      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
+      "source": "J Am Acad Child Adolesc Psychiatry",
+      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
+      "published": "2026-02",
+      "topic": "Substance Use"
+    },
+    {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
       "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
       "source": "Obstet Gynecol",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
