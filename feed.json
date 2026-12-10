@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:55:13-05:00",
+  "updated": "2026-12-10T10:51:54-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,12 +34,12 @@
       "topic": "OCD"
     },
     {
-      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
-      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
-      "source": "Behav Res Ther",
-      "url": "https://doi.org/10.1016/j.brat.2026.105187",
+      "title": "Efficacy of eye movement desensitization and reprocessing for anxiety: An umbrella review and meta-meta-analysis of randomized controlled trials",
+      "summary": "Anxiety disorders are highly prevalent, and many patients do not remit with first-line treatments. Eye Movement Desensitization and Reprocessing (EMDR) is effective for post-traumatic stress disorder (PTSD), but meta-analytic evidence on anxiety outcomes remains fragmented.",
+      "source": "J Anxiety Disord",
+      "url": "https://doi.org/10.1016/j.janxdis.2026.103243",
       "published": "2026-12",
-      "topic": "FBT"
+      "topic": "Anxiety"
     },
     {
       "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
@@ -130,14 +130,6 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
-      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04334-6",
-      "published": "2026-08-06",
-      "topic": "Anxiety"
-    },
-    {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
       "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
       "source": "J Clin Sleep Med",
@@ -146,20 +138,20 @@
       "topic": "Insomnia"
     },
     {
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
+      "published": "2026-08",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
       "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
       "source": "Transl Psychiatry",
       "url": "https://doi.org/10.1038/s41398-026-04210-3",
       "published": "2026-07-29",
       "topic": "Geriatric Psychiatry"
-    },
-    {
-      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
-      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
-      "source": "Eur Neuropsychopharmacol",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
-      "published": "2026-07",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -224,6 +216,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
+      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
+      "source": "J Am Acad Child Adolesc Psychiatry",
+      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
+      "published": "2026-02",
+      "topic": "Substance Use"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
