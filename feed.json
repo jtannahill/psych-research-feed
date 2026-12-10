@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:49:29-05:00",
+  "updated": "2026-12-10T06:51:03-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -18,10 +18,10 @@
       "topic": "Depression"
     },
     {
-      "title": "Non-pharmacological augmentation of trauma-focused psychotherapy for PTSD: a systematic review and meta-analysis",
-      "summary": "Trauma-focused psychotherapies (TFPs) effectively treat post-traumatic stress disorder (PTSD), yet patients show variable response or discontinue treatment. Numerous augmentation strategies have been developed to address these barriers, but the field lacks a framework that extends beyond mechanistic categories as well as a meta-analytic synthesis of their effects.",
+      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
+      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
       "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2745500",
+      "url": "https://doi.org/10.1080/20008066.2026.2644112",
       "published": "2026-12",
       "topic": "Trauma"
     },
@@ -32,6 +32,14 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
+    },
+    {
+      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
+      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
+      "source": "Behav Res Ther",
+      "url": "https://doi.org/10.1016/j.brat.2026.105187",
+      "published": "2026-12",
+      "topic": "FBT"
     },
     {
       "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
@@ -74,6 +82,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
+    },
+    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -90,28 +106,12 @@
       "topic": "ADHD"
     },
     {
-      "title": "Mortality Among People With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis",
-      "summary": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is associated with adverse life outcomes and increased mortality. Clarifying the magnitude of mortality risks using international data and the potential association between medication and mortality is essential to inform clinical care and motivate public health strategies to address mortality.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.39448",
-      "published": "2026-10-01",
-      "topic": "ADHD"
-    },
-    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
-    },
-    {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -160,6 +160,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
+      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
+      "published": "2026-06",
+      "topic": "ADHD"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -216,14 +224,6 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
-      "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
-      "source": "J Am Acad Child Adolesc Psychiatry",
-      "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
-      "published": "2026-02",
-      "topic": "Substance Use"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
