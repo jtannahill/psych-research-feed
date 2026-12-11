@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:55:31-05:00",
+  "updated": "2026-12-11T17:53:43-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,14 +34,6 @@
       "topic": "OCD"
     },
     {
-      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
-      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
-      "source": "Behav Res Ther",
-      "url": "https://doi.org/10.1016/j.brat.2026.105187",
-      "published": "2026-12",
-      "topic": "FBT"
-    },
-    {
       "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
       "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
       "source": "Psychother Psychosom",
@@ -72,6 +64,14 @@
       "url": "https://doi.org/10.1097/aog.0000000000006428",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
+    },
+    {
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
@@ -106,14 +106,6 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
@@ -122,12 +114,12 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
-      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04334-6",
-      "published": "2026-08-06",
-      "topic": "Anxiety"
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
@@ -184,6 +176,14 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121257",
       "published": "2026-05-15",
       "topic": "Psychopharmacology"
+    },
+    {
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "published": "2026-05-15",
+      "topic": "Anxiety"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
