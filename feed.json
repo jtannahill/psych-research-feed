@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:46:39-05:00",
+  "updated": "2026-12-12T09:47:54-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -18,6 +18,14 @@
       "topic": "Depression"
     },
     {
+      "title": "Non-pharmacological augmentation of trauma-focused psychotherapy for PTSD: a systematic review and meta-analysis",
+      "summary": "Trauma-focused psychotherapies (TFPs) effectively treat post-traumatic stress disorder (PTSD), yet patients show variable response or discontinue treatment. Numerous augmentation strategies have been developed to address these barriers, but the field lacks a framework that extends beyond mechanistic categories as well as a meta-analytic synthesis of their effects.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2745500",
+      "published": "2026-12",
+      "topic": "Trauma"
+    },
+    {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
       "summary": "Obsessive-compulsive disorder (OCD) is one of the common mental disorders globally. However, there are limited studies on the prevalence of OCD and four other disorders categorized under obsessive-compulsive and related disorders, namely, hoarding disorder, excoriation disorder, body dysmorphic disorder, and trichotillomania.",
       "source": "Am J Psychiatry",
@@ -26,12 +34,28 @@
       "topic": "OCD"
     },
     {
+      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
+      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
+      "source": "Psychother Psychosom",
+      "url": "https://doi.org/10.1159/000550633",
+      "published": "2026-11-30",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
+      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122086",
+      "published": "2026-11-01",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -82,20 +106,20 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
-    },
-    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
+      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
+      "source": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100216",
+      "published": "2026-08-11",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
@@ -122,12 +146,12 @@
       "topic": "Geriatric Psychiatry"
     },
     {
-      "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
-      "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
-      "published": "2026-07-01",
-      "topic": "DBT"
+      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
+      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
+      "source": "Sleep Breath",
+      "url": "https://doi.org/10.1007/s11325-026-03723-x",
+      "published": "2026-06-04",
+      "topic": "CBT"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -146,6 +170,14 @@
       "topic": "Depression"
     },
     {
+      "title": "Effectiveness of 13-week dialectical behavior therapy skills training for non-suicidal self-injury: a multi-center randomized clinical trial in China",
+      "summary": "Dialectical behavior therapy skills training (DBT-ST) has received empirical evidence for treating non-suicidal self-injury (NSSI). However, its effectiveness in Chinese contexts remains understudied.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726104553",
+      "published": "2026-05-28",
+      "topic": "DBT"
+    },
+    {
       "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
       "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
       "source": "J Affect Disord",
@@ -160,14 +192,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121275",
       "published": "2026-05-15",
       "topic": "Anxiety"
-    },
-    {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
     },
     {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
@@ -202,22 +226,6 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
-      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
-      "source": "Psychother Psychosom",
-      "url": "https://doi.org/10.1159/000550633",
-      "published": "2026-01-21",
-      "topic": "Combined Treatment"
-    },
-    {
-      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
-      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291725103036",
-      "published": "2026-01-09",
-      "topic": "Trauma"
-    },
-    {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
       "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
       "source": "Obstet Gynecol",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
