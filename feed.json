@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:47:51-05:00",
+  "updated": "2026-12-12T19:47:01-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,14 +16,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.122289",
       "published": "2026-12-01",
       "topic": "Depression"
-    },
-    {
-      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
-      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2644112",
-      "published": "2026-12",
-      "topic": "Trauma"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -90,12 +82,12 @@
       "topic": "ADHD"
     },
     {
-      "title": "Long-term efficacy of cognitive behavioural therapy for insomnia (CBT-I) on depressive symptoms: A systematic review and meta-analysis of randomised controlled trials",
-      "summary": "Depressive symptoms are common in individuals with persistent insomnia. Previous meta-analyses of randomised controlled trials (RCTs) showed that cognitive behavioural therapy for insomnia (CBT-I) can reduce depressive symptoms at post-treatment.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102339",
-      "published": "2026-10",
-      "topic": "CBT"
+      "title": "Repetitive Transcranial Magnetic Stimulation (rTMS) for Adolescent Depression: A Systematic Review and Meta-Analysis of Treatment Response and Suicidal Ideation Reduction",
+      "summary": "Major depressive disorder (MDD) affects 11%-19% of adolescents globally. Early treatment is vital, but the risk of relapse is high, with 46% relapse within 5 years, which threatens a chronic course.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70110",
+      "published": "2026-09",
+      "topic": "Child and Adolescent Psychiatry"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -224,6 +216,14 @@
       "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
       "published": "2026-02",
       "topic": "Substance Use"
+    },
+    {
+      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
+      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291725103036",
+      "published": "2026-01-09",
+      "topic": "Trauma"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
