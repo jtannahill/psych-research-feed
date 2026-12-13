@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:49:36-05:00",
+  "updated": "2026-12-13T02:45:54-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -10,36 +10,12 @@
       "topic": "Telepsychiatry"
     },
     {
-      "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
-      "summary": "Young adulthood is a high-risk period for major depressive disorder (MDD) onset yet is underrepresented in prevention research. This systematic review and meta-analysis examined the effectiveness of psychosocial preventive interventions in adults aged 18-25 years, focusing on symptom reduction, medium- and long-term effects, and MDD onset.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122289",
-      "published": "2026-12-01",
-      "topic": "Depression"
-    },
-    {
-      "title": "Phase-based versus non-phase-based psychological interventions for complex PTSD: a systematic review and meta-analysis",
-      "summary": "Since complex post-traumatic stress disorder (CPTSD) was incorporated to the International Classification of Diseases-11th revision (ICD-11), the construct has drawn increasing attention in clinical research due to its debilitating effects across multiple domains of functioning.",
-      "source": "Eur J Psychotraumatol",
-      "url": "https://doi.org/10.1080/20008066.2026.2644112",
-      "published": "2026-12",
-      "topic": "Trauma"
-    },
-    {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
       "summary": "Obsessive-compulsive disorder (OCD) is one of the common mental disorders globally. However, there are limited studies on the prevalence of OCD and four other disorders categorized under obsessive-compulsive and related disorders, namely, hoarding disorder, excoriation disorder, body dysmorphic disorder, and trichotillomania.",
       "source": "Am J Psychiatry",
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
-    },
-    {
-      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
-      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
-      "source": "Psychother Psychosom",
-      "url": "https://doi.org/10.1159/000550633",
-      "published": "2026-11-30",
-      "topic": "Combined Treatment"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -50,12 +26,12 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
-      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2025.10431",
-      "published": "2026-11",
-      "topic": "Suicide Prevention"
+      "title": "Interactive tele-mental health interventions for maternal depression across perinatal stages: A systematic review and meta-analysis",
+      "summary": "Interactive tele-mental health (TMH) interventions have been increasingly used to address mental health issues during the perinatal period. However, their effectiveness across perinatal stages remains unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122086",
+      "published": "2026-11-01",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -74,12 +50,12 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
-      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02575-z",
-      "published": "2026-11",
-      "topic": "Trauma"
+      "title": "Adjunctive Atypical Antipsychotics in Major Depressive Disorder: A Network Meta-Analysis Perspective and Consensus Panel Discussion",
+      "summary": "The goal of this consensus panel was to generate expert perspectives on the comparative efficacy, safety, tolerability, and clinical relevance of FDA-approved adjunctive atypical antipsychotics for adults with major depressive disorder (MDD) and inadequate response to antidepressant therapy.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.hlumnma2608",
+      "published": "2026-10-23",
+      "topic": "Depression"
     },
     {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
@@ -98,6 +74,14 @@
       "topic": "ADHD"
     },
     {
+      "title": "Comparing lithium and valproate in reducing suicide risk: A territory-wide retrospective cohort study with pairwise and network meta-analysis",
+      "summary": "Direct clinical comparisons between lithium and valproate for suicide prevention remain limited and inconclusive. We aimed to evaluate their effectiveness of suicide prevention using a retrospective cohort study and meta-analysis.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726105881",
+      "published": "2026-09-21",
+      "topic": "Suicide Prevention"
+    },
+    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
@@ -106,20 +90,28 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
+      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70179",
+      "published": "2026-09",
+      "topic": "Bipolar Disorder"
+    },
+    {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
       "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
       "source": "BMJ Open",
       "url": "https://doi.org/10.1136/bmjopen-2026-121419",
       "published": "2026-08-21",
       "topic": "Work Stress"
-    },
-    {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
@@ -138,6 +130,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "Effectiveness of Family Interventions in Bipolar Disorder: A Systematic Review",
+      "summary": "Bipolar disorder (BD) is a chronic mental health condition characterized by extreme mood swings, which significantly affects both the individual and their family system. Given the psychosocial impact of BD on families, family interventions (FI) have emerged as a promising approach to improve treatment outcomes.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70135",
+      "published": "2026-08",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
       "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
       "source": "Transl Psychiatry",
@@ -152,6 +152,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
+      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
+      "source": "Sleep Breath",
+      "url": "https://doi.org/10.1007/s11325-026-03723-x",
+      "published": "2026-06-04",
+      "topic": "CBT"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -176,22 +184,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121257",
       "published": "2026-05-15",
       "topic": "Psychopharmacology"
-    },
-    {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
-    },
-    {
-      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
-      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
-      "source": "J Clin Sleep Med",
-      "url": "https://doi.org/10.1007/s44470-025-00038-8",
-      "published": "2026-04-13",
-      "topic": "Insomnia"
     },
     {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
@@ -224,6 +216,14 @@
       "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
       "published": "2026-02",
       "topic": "Substance Use"
+    },
+    {
+      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
+      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291725103036",
+      "published": "2026-01-09",
+      "topic": "Trauma"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
