@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:54:45-05:00",
+  "updated": "2026-12-14T16:50:21-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,14 +8,6 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -122,6 +114,14 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
       "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
       "source": "J Clin Psychiatry",
@@ -146,6 +146,14 @@
       "topic": "Anxiety"
     },
     {
+      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
+      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04210-3",
+      "published": "2026-07-29",
+      "topic": "Geriatric Psychiatry"
+    },
+    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
@@ -160,6 +168,14 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
       "published": "2026-06",
       "topic": "ADHD"
+    },
+    {
+      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
+      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121378",
+      "published": "2026-06-01",
+      "topic": "Insomnia"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -202,14 +218,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
-      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
-      "source": "Acta Psychiatr Scand",
-      "url": "https://doi.org/10.1111/acps.70051",
-      "published": "2026-02",
-      "topic": "Geriatric Psychiatry"
-    },
-    {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
       "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
       "source": "J Am Acad Child Adolesc Psychiatry",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
