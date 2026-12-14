@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:51:28-05:00",
+  "updated": "2026-12-14T00:46:32-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -18,6 +18,14 @@
       "topic": "Depression"
     },
     {
+      "title": "Non-pharmacological augmentation of trauma-focused psychotherapy for PTSD: a systematic review and meta-analysis",
+      "summary": "Trauma-focused psychotherapies (TFPs) effectively treat post-traumatic stress disorder (PTSD), yet patients show variable response or discontinue treatment. Numerous augmentation strategies have been developed to address these barriers, but the field lacks a framework that extends beyond mechanistic categories as well as a meta-analytic synthesis of their effects.",
+      "source": "Eur J Psychotraumatol",
+      "url": "https://doi.org/10.1080/20008066.2026.2745500",
+      "published": "2026-12",
+      "topic": "Trauma"
+    },
+    {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
       "summary": "Obsessive-compulsive disorder (OCD) is one of the common mental disorders globally. However, there are limited studies on the prevalence of OCD and four other disorders categorized under obsessive-compulsive and related disorders, namely, hoarding disorder, excoriation disorder, body dysmorphic disorder, and trichotillomania.",
       "source": "Am J Psychiatry",
@@ -26,28 +34,12 @@
       "topic": "OCD"
     },
     {
-      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
-      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
-      "source": "Psychother Psychosom",
-      "url": "https://doi.org/10.1159/000550633",
-      "published": "2026-11-30",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
-      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2025.10431",
-      "published": "2026-11",
-      "topic": "Suicide Prevention"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -66,6 +58,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Lithium in the Prevention of Postpartum Recurrence of Mood Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Women with bipolar disorder are at increased risk for relapse/recurrence during the postpartum period. This risk decreases with prophylactic pharmacologic treatment, compared to those who remain medication-free.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16567",
+      "published": "2026-10-26",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -82,12 +82,20 @@
       "topic": "ADHD"
     },
     {
-      "title": "Long-term efficacy of cognitive behavioural therapy for insomnia (CBT-I) on depressive symptoms: A systematic review and meta-analysis of randomised controlled trials",
-      "summary": "Depressive symptoms are common in individuals with persistent insomnia. Previous meta-analyses of randomised controlled trials (RCTs) showed that cognitive behavioural therapy for insomnia (CBT-I) can reduce depressive symptoms at post-treatment.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102339",
-      "published": "2026-10",
-      "topic": "CBT"
+      "title": "Mortality Among People With Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis",
+      "summary": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is associated with adverse life outcomes and increased mortality. Clarifying the magnitude of mortality risks using international data and the potential association between medication and mortality is essential to inform clinical care and motivate public health strategies to address mortality.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.39448",
+      "published": "2026-10-01",
+      "topic": "ADHD"
+    },
+    {
+      "title": "Comparing lithium and valproate in reducing suicide risk: A territory-wide retrospective cohort study with pairwise and network meta-analysis",
+      "summary": "Direct clinical comparisons between lithium and valproate for suicide prevention remain limited and inconclusive. We aimed to evaluate their effectiveness of suicide prevention using a retrospective cohort study and meta-analysis.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726105881",
+      "published": "2026-09-21",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -96,14 +104,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
-    },
-    {
-      "title": "Managing Sleep in Bipolar Disorder: An Overview of Pharmacological and Non-Pharmacological Interventions",
-      "summary": "Sleep disturbances are common in individuals with bipolar disorder (BD) and are linked to greater symptom severity, higher relapse risk, and increased suicidality. Despite their clinical relevance, sleep problems in BD are frequently underdiagnosed and inadequately treated.",
-      "source": "Bipolar Disord",
-      "url": "https://doi.org/10.1111/bdi.70179",
-      "published": "2026-09",
-      "topic": "Bipolar Disorder"
     },
     {
       "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
@@ -138,20 +138,20 @@
       "topic": "Geriatric Psychiatry"
     },
     {
+      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
+      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
+      "published": "2026-07",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
-      "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
-      "published": "2026-06",
-      "topic": "ADHD"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -218,12 +218,12 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Trauma-focused psychological interventions for psychosis: Meta-analytic evidence of differential effects on delusions and hallucinations",
-      "summary": "Childhood trauma is a well-established risk factor for the onset and persistence of psychotic symptoms. Consequently, trauma-focused interventions (TFIs) are increasingly incorporated into psychosis treatment, though their effectiveness in reducing hallucinations and delusions remains unclear.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291725103036",
-      "published": "2026-01-09",
-      "topic": "Trauma"
+      "title": "Modifiers in Effects of Combined Pharmacotherapy and Psychotherapy versus Pharmacotherapy Alone for Adult Depression: An Individual Participant Data Meta-Analysis",
+      "summary": "It is not clear which individual-patient- and study-level variables modify the effects in the comparison of combined treatment versus pharmacotherapy alone for adult depression. Randomized trials comparing combined treatment with pharmacotherapy alone were identified on September 1, 2024, and individual participant data (IPD) requested from the authors.",
+      "source": "Psychother Psychosom",
+      "url": "https://doi.org/10.1159/000550633",
+      "published": "2026-01-21",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
