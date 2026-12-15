@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:53:25-05:00",
+  "updated": "2026-12-15T07:53:21-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,14 +8,6 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -40,22 +32,6 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
-    },
-    {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
-      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
-      "published": "2026-12-01",
-      "topic": "Suicide Prevention"
-    },
-    {
-      "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
-      "summary": "Evidence indicates the potential efficacy of trauma-focused therapies for post-traumatic stress disorder (PTSD) in psychosis. This is the first randomized controlled trial to evaluate the superiority of Prolonged Exposure (PE), Eye Movement Desensitization and Reprocessing therapy (EMDR), and Cognitive Restructuring (CR) plus treatment as usual, compared to a waiting-list (WL) plus treatment as usual control group.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291726106291",
-      "published": "2026-11-09",
-      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -90,22 +66,6 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
-      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02575-z",
-      "published": "2026-11",
-      "topic": "Trauma"
-    },
-    {
-      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
-      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
-      "source": "CDC MMWR",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
-      "published": "2026-10-13",
-      "topic": "Eating Disorders"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -136,6 +96,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
+    },
+    {
+      "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
+      "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16478",
+      "published": "2026-08-31",
+      "topic": "Substance Use"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
@@ -178,6 +146,22 @@
       "topic": "ADHD"
     },
     {
+      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
+      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121378",
+      "published": "2026-06-01",
+      "topic": "Insomnia"
+    },
+    {
+      "title": "Disentangling PTSD and MDD: Examining temporal changes in symptoms during trauma-focused treatment",
+      "summary": "Major depressive disorder (MDD) frequently co-occurs with posttraumatic stress disorder (PTSD), yet little is known about the sequence of symptom changes in trauma-focused treatment for individuals with this comorbidity. This study used disaggregated cross-lagged multilevel models to examine the temporal relationships between PTSD and depression symptom change in a randomized clinical trial comparing cognitive processing therapy (CPT) and CPT enhanced with behavioral activation (BA+CPT).",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121355",
+      "published": "2026-06-01",
+      "topic": "Trauma"
+    },
+    {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
       "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
       "source": "Am J Psychiatry",
@@ -210,6 +194,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
+      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
+      "source": "World J Biol Psychiatry",
+      "url": "https://doi.org/10.1080/15622975.2026.2626934",
+      "published": "2026-04",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
+      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120003",
+      "published": "2025-12-15",
+      "topic": "Perinatal Mental Health"
     }
   ]
 }
