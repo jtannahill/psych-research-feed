@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:55:05-05:00",
+  "updated": "2026-12-15T09:47:17-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,14 +8,6 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -40,14 +32,6 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
-    },
-    {
-      "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
-      "summary": "Evidence indicates the potential efficacy of trauma-focused therapies for post-traumatic stress disorder (PTSD) in psychosis. This is the first randomized controlled trial to evaluate the superiority of Prolonged Exposure (PE), Eye Movement Desensitization and Reprocessing therapy (EMDR), and Cognitive Restructuring (CR) plus treatment as usual, compared to a waiting-list (WL) plus treatment as usual control group.",
-      "source": "Psychol Med",
-      "url": "https://doi.org/10.1017/s0033291726106291",
-      "published": "2026-11-09",
-      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -82,12 +66,12 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
-      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
-      "source": "CDC MMWR",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
-      "published": "2026-10-13",
-      "topic": "Eating Disorders"
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
@@ -138,14 +122,6 @@
       "topic": "Anxiety"
     },
     {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
-    },
-    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
@@ -162,12 +138,28 @@
       "topic": "ADHD"
     },
     {
+      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
+      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121378",
+      "published": "2026-06-01",
+      "topic": "Insomnia"
+    },
+    {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
       "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
       "source": "Am J Psychiatry",
       "url": "https://doi.org/10.1176/appi.ajp.20250641",
       "published": "2026-06-01",
       "topic": "Depression"
+    },
+    {
+      "title": "Pharmacotherapy for post traumatic stress disorder (PTSD)",
+      "summary": "Posttraumatic stress disorder (PTSD) is a prevalent and disabling disorder. Evidence that PTSD is characterised by specific psychobiological dysfunctions has contributed to a growing interest in the use of medication in its treatment.",
+      "source": "Cochrane Database Syst Rev",
+      "url": "https://doi.org/10.1002/14651858.cd002795.pub4",
+      "published": "2026-05-28",
+      "topic": "Trauma"
     },
     {
       "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
@@ -194,6 +186,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
+      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
+      "source": "World J Biol Psychiatry",
+      "url": "https://doi.org/10.1080/15622975.2026.2626934",
+      "published": "2026-04",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
       "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
       "source": "Lancet Psychiatry",
@@ -208,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
