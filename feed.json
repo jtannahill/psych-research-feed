@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:52:17-05:00",
+  "updated": "2026-12-14T19:50:08-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,6 +8,14 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
+    },
+    {
+      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
+      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
+      "source": "Sleep Med Rev",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
+      "published": "2026-12",
+      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -98,12 +106,12 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Vornorexant versus lemborexant for insomnia disorder: a systematic review and network meta-analysis",
-      "summary": "This frequentist network meta-analysis was conducted to compare vornorexant (VOR) and lemborexant (LEM) in terms of efficacy, tolerability, and safety outcomes in adults with insomnia disorder. Efficacy outcomes evaluated at weeks 1 and 2 included subjective time to sleep onset (sTSO), which served as the primary outcome at week 2, as well as subjective total sleep time (sTST), subjective wake after sleep onset (sWASO), and subjective sleep efficiency.",
-      "source": "Int J Neuropsychopharmacol",
-      "url": "https://doi.org/10.1093/ijnp/pyag047",
-      "published": "2026-09-01",
-      "topic": "Insomnia"
+      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
+      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
+      "published": "2026-09-04",
+      "topic": "Depression"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
@@ -128,14 +136,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121798",
       "published": "2026-08-15",
       "topic": "Bipolar Disorder"
-    },
-    {
-      "title": "Behavioral activation and prevention of depression in at-risk adults: A meta-analysis",
-      "summary": "Cognitive-behavioral interventions are effective for depression prevention but face challenges with adherence and cost. This meta-analysis evaluated the effectiveness of behavioral activation (BA) in reducing depressive symptoms in selective and indicated prevention.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121740",
-      "published": "2026-08-15",
-      "topic": "Depression"
     },
     {
       "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
@@ -194,6 +194,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
+      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
+      "source": "J Psychiatr Res",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
+      "published": "2026-03",
+      "topic": "Combined Treatment"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
-    },
-    {
-      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
-      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120003",
-      "published": "2025-12-15",
-      "topic": "Perinatal Mental Health"
     }
   ]
 }
