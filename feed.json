@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:48:28-05:00",
+  "updated": "2026-12-16T01:52:27-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,6 +8,14 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
+    },
+    {
+      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
+      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
+      "source": "Sleep Med Rev",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
+      "published": "2026-12",
+      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -34,20 +42,20 @@
       "topic": "FBT"
     },
     {
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
+      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
+      "published": "2026-12-01",
+      "topic": "Suicide Prevention"
+    },
+    {
       "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
       "summary": "Evidence indicates the potential efficacy of trauma-focused therapies for post-traumatic stress disorder (PTSD) in psychosis. This is the first randomized controlled trial to evaluate the superiority of Prolonged Exposure (PE), Eye Movement Desensitization and Reprocessing therapy (EMDR), and Cognitive Restructuring (CR) plus treatment as usual, compared to a waiting-list (WL) plus treatment as usual control group.",
       "source": "Psychol Med",
       "url": "https://doi.org/10.1017/s0033291726106291",
       "published": "2026-11-09",
       "topic": "Trauma"
-    },
-    {
-      "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
-      "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2026.10580",
-      "published": "2026-11",
-      "topic": "Deprescribing"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -72,6 +80,14 @@
       "url": "https://doi.org/10.1097/aog.0000000000006428",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
+    },
+    {
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
     },
     {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
@@ -114,11 +130,11 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
       "topic": "Bipolar Disorder"
     },
     {
@@ -146,20 +162,20 @@
       "topic": "DBT"
     },
     {
+      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
+      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
+      "source": "Sleep Breath",
+      "url": "https://doi.org/10.1007/s11325-026-03723-x",
+      "published": "2026-06-04",
+      "topic": "CBT"
+    },
+    {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
       "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
       "source": "Lancet Psychiatry",
       "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
       "published": "2026-06",
       "topic": "ADHD"
-    },
-    {
-      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
-      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121378",
-      "published": "2026-06-01",
-      "topic": "Insomnia"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -178,28 +194,12 @@
       "topic": "Psychopharmacology"
     },
     {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
-    },
-    {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
       "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
       "source": "J Clin Sleep Med",
       "url": "https://doi.org/10.1007/s44470-025-00038-8",
       "published": "2026-04-13",
       "topic": "Insomnia"
-    },
-    {
-      "title": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
-      "summary": "Mental disorders and substance use disorders (SUDs) are among the leading reasons for which the medical use of cannabinoids has been approved, but their efficacy and safety in treating these conditions is yet to be established. We conducted a systematic review and meta-analysis of randomised controlled trials (RCTs) testing the efficacy and safety of cannabinoids as the primary treatment for mental disorders or SUDs.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00015-5",
-      "published": "2026-04",
-      "topic": "Substance Use"
     },
     {
       "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
