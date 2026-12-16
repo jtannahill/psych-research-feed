@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-15T19:45:43-05:00",
+  "updated": "2026-12-15T20:45:58-05:00",
   "items": [
-    {
-      "title": "Remission status in persistent depressive disorder following acute treatment with psychotherapy plus medication or medication alone: A 2-year naturalistic follow-up",
-      "summary": "Long-term benefits of acute-phase treatments for persistent depressive disorder (PDD) are unclear. Treatment guidelines disagree on the efficacy of cognitive behavioral analysis system of psychotherapy (CBASP).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.122506",
-      "published": "2026-12-15",
-      "topic": "Depression"
-    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -16,6 +8,14 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
+    },
+    {
+      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
+      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
+      "source": "Sleep Med Rev",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
+      "published": "2026-12",
+      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -40,6 +40,14 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
+    },
+    {
+      "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
+      "summary": "Evidence indicates the potential efficacy of trauma-focused therapies for post-traumatic stress disorder (PTSD) in psychosis. This is the first randomized controlled trial to evaluate the superiority of Prolonged Exposure (PE), Eye Movement Desensitization and Reprocessing therapy (EMDR), and Cognitive Restructuring (CR) plus treatment as usual, compared to a waiting-list (WL) plus treatment as usual control group.",
+      "source": "Psychol Med",
+      "url": "https://doi.org/10.1017/s0033291726106291",
+      "published": "2026-11-09",
+      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -95,6 +103,22 @@
       "source": "Lancet Psychiatry",
       "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
       "published": "2026-10",
+      "topic": "Schizophrenia"
+    },
+    {
+      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
+      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
+      "published": "2026-09-04",
+      "topic": "Depression"
+    },
+    {
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
       "topic": "Schizophrenia"
     },
     {
@@ -154,22 +178,6 @@
       "topic": "ADHD"
     },
     {
-      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
-      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121378",
-      "published": "2026-06-01",
-      "topic": "Insomnia"
-    },
-    {
-      "title": "Disentangling PTSD and MDD: Examining temporal changes in symptoms during trauma-focused treatment",
-      "summary": "Major depressive disorder (MDD) frequently co-occurs with posttraumatic stress disorder (PTSD), yet little is known about the sequence of symptom changes in trauma-focused treatment for individuals with this comorbidity. This study used disaggregated cross-lagged multilevel models to examine the temporal relationships between PTSD and depression symptom change in a randomized clinical trial comparing cognitive processing therapy (CPT) and CPT enhanced with behavioral activation (BA+CPT).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121355",
-      "published": "2026-06-01",
-      "topic": "Trauma"
-    },
-    {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
       "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
       "source": "Am J Psychiatry",
@@ -200,14 +208,6 @@
       "url": "https://doi.org/10.1007/s44470-025-00038-8",
       "published": "2026-04-13",
       "topic": "Insomnia"
-    },
-    {
-      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
-      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
-      "source": "Schizophr Bull",
-      "url": "https://doi.org/10.1093/schbul/sbag023",
-      "published": "2026-03-07",
-      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
