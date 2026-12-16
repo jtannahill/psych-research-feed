@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:47:55-05:00",
+  "updated": "2026-12-16T03:53:40-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -18,20 +18,20 @@
       "topic": "OCD"
     },
     {
+      "title": "Effects of probiotic supplementation on sleep and psychological outcomes in adults with mild-to-moderate insomnia symptoms and work-related stress: A randomized, placebo-controlled, double-blind trial",
+      "summary": "This study aimed to investigate the effects of the Cerebiome® probiotic supplement on mild to moderate insomnia symptoms associated with work-related stress. Using a randomized, placebo-controlled, double-blind, parallel design, adults aged 18-65 with mild to moderate insomnia symptoms but no diagnosis of mental disorder or severe psychosocial distress, were randomized at a 1:1 ratio to receive probiotics or placebo daily for 12 weeks.",
+      "source": "Sleep Med",
+      "url": "https://doi.org/10.1016/j.sleep.2026.109223",
+      "published": "2026-12",
+      "topic": "Work Stress"
+    },
+    {
       "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
       "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
       "source": "Behav Res Ther",
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
-    },
-    {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
-      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
-      "published": "2026-12-01",
-      "topic": "Suicide Prevention"
     },
     {
       "title": "Prolonged exposure, eye movement desensitization and reprocessing therapy, and cognitive restructuring versus waiting-list for individuals with PTSD and psychosis (RE.PROCESS): A multicenter, four-arm, assessor-masked, superiority randomized controlled trial",
@@ -122,12 +122,12 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
-      "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
-      "source": "BMJ Open",
-      "url": "https://doi.org/10.1136/bmjopen-2026-121419",
-      "published": "2026-08-21",
-      "topic": "Work Stress"
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
@@ -144,14 +144,6 @@
       "url": "https://doi.org/10.1038/s41398-026-04334-6",
       "published": "2026-08-06",
       "topic": "Anxiety"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
