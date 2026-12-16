@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:45:58-05:00",
+  "updated": "2026-12-15T21:50:13-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -8,14 +8,6 @@
       "url": "https://doi.org/10.1177/15305627261486258",
       "published": "2026-12",
       "topic": "Telepsychiatry"
-    },
-    {
-      "title": "Insomnia as risk factor for brain, mental and general health consequences: an umbrella systematic review",
-      "summary": "Sleep quality is a determinant of health, and insomnia could be a risk factor for brain health. We searched MEDLINE and EMBASE (last search August 2025) to identify systematic reviews with meta-analysis (SMRAs) that evaluated insomnia as a predictive factor of dementia, stroke, depression, suicide, death, occupational injuries, and hospitalization.",
-      "source": "Sleep Med Rev",
-      "url": "https://doi.org/10.1016/j.smrv.2026.102372",
-      "published": "2026-12",
-      "topic": "Insomnia"
     },
     {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
@@ -122,14 +114,6 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
-    },
-    {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
       "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
       "source": "J Clin Psychiatry",
@@ -176,6 +160,14 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
       "published": "2026-06",
       "topic": "ADHD"
+    },
+    {
+      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
+      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121378",
+      "published": "2026-06-01",
+      "topic": "Insomnia"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "The effect of digital health intervention on perinatal negative emotions: A meta-analysis",
+      "summary": "Women are prone to negative emotions, including fear symptoms, anxiety symptoms and depressive symptoms. Digital health intervention (DHI) has the potential to alleviate these symptoms.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120003",
+      "published": "2025-12-15",
+      "topic": "Perinatal Mental Health"
     }
   ]
 }
