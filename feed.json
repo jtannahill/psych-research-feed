@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:49:13-05:00",
+  "updated": "2026-12-17T13:54:17-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -32,6 +32,14 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
+    },
+    {
+      "title": "Comparative efficacy and tolerability of pharmacological interventions for the acute treatment of obsessive-compulsive disorder across the lifespan: a systematic review and network meta-analysis",
+      "summary": "Pharmacological treatment is recommended for obsessive-compulsive disorder. Several options are available, yet little is known on comparative effects of individual medications.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00328-7",
+      "published": "2026-12",
+      "topic": "OCD"
     },
     {
       "title": "Clinical guidance on the use of esketamine nasal spray for patients with treatment resistant depression: A European Delphi consensus report",
@@ -130,28 +138,12 @@
       "topic": "Anxiety"
     },
     {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
-    },
-    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
