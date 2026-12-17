@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T20:47:35-05:00",
+  "updated": "2026-12-16T21:48:07-05:00",
   "items": [
+    {
+      "title": "Predicting cognitive-behavioral therapy outcomes in obsessive-compulsive disorder from inhibitory control neural activity: A mega-analysis and machine learning study from the ENIGMA-OCD consortium",
+      "summary": "Cognitive behavioral therapy (CBT) is an effective treatment for obsessive-compulsive disorder (OCD), yet it remains difficult to predict who will respond. This study investigates associations between neural activity during inhibitory control tasks and CBT outcomes, and its value as a predictive marker of CBT outcome.",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.113879",
+      "published": "2027-01",
+      "topic": "CBT"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -32,6 +40,14 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
+    },
+    {
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
+      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
+      "published": "2026-12-01",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -90,12 +106,12 @@
       "topic": "Depression"
     },
     {
-      "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
-      "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.26r16478",
-      "published": "2026-08-31",
-      "topic": "Substance Use"
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
@@ -184,22 +200,6 @@
       "url": "https://doi.org/10.1080/15622975.2026.2626934",
       "published": "2026-04",
       "topic": "Eating Disorders"
-    },
-    {
-      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
-      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
-      "source": "Schizophr Bull",
-      "url": "https://doi.org/10.1093/schbul/sbag023",
-      "published": "2026-03-07",
-      "topic": "Schizophrenia"
-    },
-    {
-      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
-      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
-      "published": "2026-03",
-      "topic": "Combined Treatment"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
