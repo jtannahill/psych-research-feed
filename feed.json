@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:46:13-05:00",
+  "updated": "2026-12-17T08:54:13-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -24,6 +24,14 @@
       "url": "https://doi.org/10.1016/j.sleep.2026.109223",
       "published": "2026-12",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
+      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
+      "source": "Behav Res Ther",
+      "url": "https://doi.org/10.1016/j.brat.2026.105187",
+      "published": "2026-12",
+      "topic": "FBT"
     },
     {
       "title": "Clinical guidance on the use of esketamine nasal spray for patients with treatment resistant depression: A European Delphi consensus report",
@@ -66,14 +74,6 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
-      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
-      "source": "J Child Psychol Psychiatry",
-      "url": "https://doi.org/10.1111/jcpp.70185",
-      "published": "2026-11",
-      "topic": "FBT"
-    },
-    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -98,20 +98,12 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
-      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
-      "published": "2026-09-01",
-      "topic": "Schizophrenia"
-    },
-    {
-      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
-      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20251037",
-      "published": "2026-09-01",
-      "topic": "Combined Treatment"
+      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
+      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
+      "published": "2026-09-04",
+      "topic": "Depression"
     },
     {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
@@ -122,11 +114,11 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
       "topic": "Bipolar Disorder"
     },
     {
@@ -146,6 +138,14 @@
       "topic": "DBT"
     },
     {
+      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
+      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
+      "published": "2026-06",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
       "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
       "source": "Lancet Psychiatry",
@@ -160,14 +160,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121378",
       "published": "2026-06-01",
       "topic": "Insomnia"
-    },
-    {
-      "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
-      "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20250641",
-      "published": "2026-06-01",
-      "topic": "Depression"
     },
     {
       "title": "Pharmacotherapy for post traumatic stress disorder (PTSD)",
@@ -200,6 +192,14 @@
       "url": "https://doi.org/10.1007/s44470-025-00038-8",
       "published": "2026-04-13",
       "topic": "Insomnia"
+    },
+    {
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
