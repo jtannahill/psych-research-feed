@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-16T21:48:07-05:00",
+  "updated": "2026-12-16T22:51:41-05:00",
   "items": [
-    {
-      "title": "Predicting cognitive-behavioral therapy outcomes in obsessive-compulsive disorder from inhibitory control neural activity: A mega-analysis and machine learning study from the ENIGMA-OCD consortium",
-      "summary": "Cognitive behavioral therapy (CBT) is an effective treatment for obsessive-compulsive disorder (OCD), yet it remains difficult to predict who will respond. This study investigates associations between neural activity during inhibitory control tasks and CBT outcomes, and its value as a predictive marker of CBT outcome.",
-      "source": "Eur Neuropsychopharmacol",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.113879",
-      "published": "2027-01",
-      "topic": "CBT"
-    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -82,6 +74,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
+      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
+      "source": "CDC MMWR",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
+      "published": "2026-10-13",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
@@ -128,6 +128,22 @@
       "url": "https://doi.org/10.1038/s41398-026-04334-6",
       "published": "2026-08-06",
       "topic": "Anxiety"
+    },
+    {
+      "title": "Cognitive behavioural therapy for sleep problems in psychosis: systematic review of effectiveness and acceptability",
+      "summary": "Sleep problems are common among people with psychosis. Research suggests poor sleep is causally related to psychosis, anxiety and depression.",
+      "source": "Br J Psychiatry",
+      "url": "https://doi.org/10.1192/bjp.2025.86",
+      "published": "2026-08",
+      "topic": "CBT"
+    },
+    {
+      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
+      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04210-3",
+      "published": "2026-07-29",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -178,14 +194,6 @@
       "topic": "Psychopharmacology"
     },
     {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
-    },
-    {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
       "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
       "source": "J Clin Sleep Med",
@@ -194,12 +202,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
-      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
-      "source": "World J Biol Psychiatry",
-      "url": "https://doi.org/10.1080/15622975.2026.2626934",
-      "published": "2026-04",
-      "topic": "Eating Disorders"
+      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
+      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
+      "source": "J Psychiatr Res",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
+      "published": "2026-03",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
@@ -210,12 +218,12 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
-      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
-      "source": "Acta Psychiatr Scand",
-      "url": "https://doi.org/10.1111/acps.70051",
-      "published": "2026-02",
-      "topic": "Geriatric Psychiatry"
+      "title": "Comparative effectiveness and exploratory dose-response of exercise for adolescent depression: a network meta-analysis of randomized controlled trials",
+      "summary": "Adolescent depression is a global mental health concern, with significant functional impairment and long-term consequences. Exercise shows therapeutic potential, but the comparative efficacy of different modalities and parameters remains unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120512",
+      "published": "2026-02-01",
+      "topic": "Child and Adolescent Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
@@ -232,14 +240,6 @@
       "url": "https://doi.org/10.1097/aog.0000000000006093",
       "published": "2026-01-01",
       "topic": "Perinatal Mental Health"
-    },
-    {
-      "title": "Efficacy and safety of transcranial magnetic stimulation in the treatment of children, adolescents and young adults with depression: A meta-analysis of randomized controlled trials",
-      "summary": "Depression among young populations remains a major public health concern with limited treatment options. While repeated transcranial magnetic stimulation (rTMS) benefits adults with depression, its efficacy and safety in younger populations are unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120132",
-      "published": "2026-01-01",
-      "topic": "Child and Adolescent Psychiatry"
     }
   ]
 }
