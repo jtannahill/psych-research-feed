@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T22:51:41-05:00",
+  "updated": "2026-12-16T23:45:40-05:00",
   "items": [
+    {
+      "title": "Dissociation features and the relationship to antidepressant efficacy after esketamine infusion in adolescents with major depression: A longitudinal controlled trial",
+      "summary": "A publication in Journal of Affective Disorders titled “Dissociation features and the relationship to antidepressant efficacy after esketamine infusion in adolescents with major depression: A longitudinal controlled trial.”",
+      "source": "Journal of Affective Disorders",
+      "url": "https://doi.org/10.1016/j.jad.2026.122866",
+      "published": "2026-12-13",
+      "topic": "Psychopharmacology"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -32,14 +40,6 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
-    },
-    {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
-      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
-      "published": "2026-12-01",
-      "topic": "Suicide Prevention"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -114,6 +114,14 @@
       "topic": "Schizophrenia"
     },
     {
+      "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
+      "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
+      "source": "J Clin Psychiatry",
+      "url": "https://doi.org/10.4088/jcp.26r16478",
+      "published": "2026-08-31",
+      "topic": "Substance Use"
+    },
+    {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
       "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
       "source": "J Affect Disord",
@@ -128,14 +136,6 @@
       "url": "https://doi.org/10.1038/s41398-026-04334-6",
       "published": "2026-08-06",
       "topic": "Anxiety"
-    },
-    {
-      "title": "Cognitive behavioural therapy for sleep problems in psychosis: systematic review of effectiveness and acceptability",
-      "summary": "Sleep problems are common among people with psychosis. Research suggests poor sleep is causally related to psychosis, anxiety and depression.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2025.86",
-      "published": "2026-08",
-      "topic": "CBT"
     },
     {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
@@ -186,12 +186,12 @@
       "topic": "Trauma"
     },
     {
-      "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
-      "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
+      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
+      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
       "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121257",
-      "published": "2026-05-15",
-      "topic": "Psychopharmacology"
+      "url": "https://doi.org/10.1016/j.jad.2025.121107",
+      "published": "2026-04-15",
+      "topic": "CBT"
     },
     {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
@@ -218,14 +218,6 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Comparative effectiveness and exploratory dose-response of exercise for adolescent depression: a network meta-analysis of randomized controlled trials",
-      "summary": "Adolescent depression is a global mental health concern, with significant functional impairment and long-term consequences. Exercise shows therapeutic potential, but the comparative efficacy of different modalities and parameters remains unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120512",
-      "published": "2026-02-01",
-      "topic": "Child and Adolescent Psychiatry"
-    },
-    {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
       "summary": "To enhance the quality of care and clinical outcomes for adolescents with substance use disorder (SUD) and problematic substance use (PSU). The aims are 2-fold: (1) to summarize empirically based guidance about the psychosocial, behavioral, and psychopharmacologic treatment of SUDs and PSU in adolescents and young adults; and (2) to summarize expert-based guidance about the assessment and clinical management of these disorders.",
       "source": "J Am Acad Child Adolesc Psychiatry",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1097/aog.0000000000006093",
       "published": "2026-01-01",
       "topic": "Perinatal Mental Health"
+    },
+    {
+      "title": "Efficacy and safety of transcranial magnetic stimulation in the treatment of children, adolescents and young adults with depression: A meta-analysis of randomized controlled trials",
+      "summary": "Depression among young populations remains a major public health concern with limited treatment options. While repeated transcranial magnetic stimulation (rTMS) benefits adults with depression, its efficacy and safety in younger populations are unclear.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.120132",
+      "published": "2026-01-01",
+      "topic": "Child and Adolescent Psychiatry"
     }
   ]
 }
