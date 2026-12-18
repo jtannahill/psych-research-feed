@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T08:52:27-05:00",
+  "updated": "2026-12-18T09:48:06-05:00",
   "items": [
+    {
+      "title": "Efficacy of Non-Invasive Brain Stimulation on the Treatment of Late Life Depression: A Systematic Review and Network Meta-Analysis",
+      "summary": "This network meta-analysis (NMA) aimed to evaluate the comparative efficacy of non-invasive brain stimulation (NIBS) interventions for late-life depression (LLD), with treatment rankings provided as a secondary outcome. We conducted a systematic review and NMA of randomized controlled trials (RCTs) assessing NIBS for major depressive disorder in adults aged ≥ 60 years.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70144",
+      "published": "2027-01",
+      "topic": "Depression"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -16,14 +24,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
-    },
-    {
-      "title": "Effects of probiotic supplementation on sleep and psychological outcomes in adults with mild-to-moderate insomnia symptoms and work-related stress: A randomized, placebo-controlled, double-blind trial",
-      "summary": "This study aimed to investigate the effects of the Cerebiome® probiotic supplement on mild to moderate insomnia symptoms associated with work-related stress. Using a randomized, placebo-controlled, double-blind, parallel design, adults aged 18-65 with mild to moderate insomnia symptoms but no diagnosis of mental disorder or severe psychosocial distress, were randomized at a 1:1 ratio to receive probiotics or placebo daily for 12 weeks.",
-      "source": "Sleep Med",
-      "url": "https://doi.org/10.1016/j.sleep.2026.109223",
-      "published": "2026-12",
-      "topic": "Work Stress"
     },
     {
       "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
@@ -74,14 +74,6 @@
       "topic": "FBT"
     },
     {
-      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
-      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
-      "source": "Neuropsychopharmacology",
-      "url": "https://doi.org/10.1038/s41386-026-02575-z",
-      "published": "2026-11",
-      "topic": "Trauma"
-    },
-    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -106,14 +98,6 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
-      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
-      "published": "2026-09-04",
-      "topic": "Depression"
-    },
-    {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
       "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
       "source": "JAMA Psychiatry",
@@ -130,6 +114,14 @@
       "topic": "Substance Use"
     },
     {
+      "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
+      "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
+      "source": "BMJ Open",
+      "url": "https://doi.org/10.1136/bmjopen-2026-121419",
+      "published": "2026-08-21",
+      "topic": "Work Stress"
+    },
+    {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
       "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
       "source": "J Affect Disord",
@@ -144,14 +136,6 @@
       "url": "https://doi.org/10.1038/s41398-026-04334-6",
       "published": "2026-08-06",
       "topic": "Anxiety"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -210,12 +194,28 @@
       "topic": "CBT"
     },
     {
+      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-025-00038-8",
+      "published": "2026-04-13",
+      "topic": "Insomnia"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
