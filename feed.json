@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:53:14-05:00",
+  "updated": "2026-12-18T06:48:32-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,20 +34,12 @@
       "topic": "FBT"
     },
     {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
-      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
-      "published": "2026-12-01",
-      "topic": "Suicide Prevention"
-    },
-    {
-      "title": "A randomised controlled trial of a culturally adapted didactic strategy for suicidal ideation (CADS-S) in young male students in Pakistan",
-      "summary": "Suicidal ideation, plans and attempts, is a leading public health issues among adolescents worldwide, including in Pakistan. This study examines the effectiveness of a culturally adapted didactic strategy (CADS) in targeting suicidal ideation and associated symptomatology (ClinicalTrials.gov: NCT05324670).",
-      "source": "Ir J Psychol Med",
-      "url": "https://doi.org/10.1017/ipm.2026.10172",
+      "title": "Clinical guidance on the use of esketamine nasal spray for patients with treatment resistant depression: A European Delphi consensus report",
+      "summary": "Esketamine nasal spray (NS) is an established treatment for patients with treatment resistant depression (TRD). To further optimise real-world outcomes, consensus is needed regarding strategies to enhance patient outcomes and decision-making factors for pivotal timepoints in esketamine NS treatment.",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112907",
       "published": "2026-12",
-      "topic": "Suicide Prevention"
+      "topic": "Depression"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -56,6 +48,14 @@
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
+      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
+      "source": "Br J Psychiatry",
+      "url": "https://doi.org/10.1192/bjp.2025.10431",
+      "published": "2026-11",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -88,6 +88,14 @@
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
+    },
+    {
+      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
+      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
+      "published": "2026-10",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
@@ -160,14 +168,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121378",
       "published": "2026-06-01",
       "topic": "Insomnia"
-    },
-    {
-      "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
-      "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
-      "source": "Am J Psychiatry",
-      "url": "https://doi.org/10.1176/appi.ajp.20250641",
-      "published": "2026-06-01",
-      "topic": "Depression"
     },
     {
       "title": "Pharmacotherapy for post traumatic stress disorder (PTSD)",
