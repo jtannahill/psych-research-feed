@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:51:27-05:00",
+  "updated": "2026-12-17T21:51:22-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -40,14 +40,6 @@
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112907",
       "published": "2026-12",
       "topic": "Depression"
-    },
-    {
-      "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
-      "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2026.10580",
-      "published": "2026-11",
-      "topic": "Deprescribing"
     },
     {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
@@ -98,12 +90,12 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
-      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
-      "published": "2026-09-04",
-      "topic": "Depression"
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
@@ -162,6 +154,14 @@
       "topic": "Insomnia"
     },
     {
+      "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
+      "summary": "Electroconvulsive therapy (ECT) is a highly effective treatment for depression, yet relapse rates up to 50% within a year are reported. Studies have examined ECT, pharmacological, and nonpharmacological relapse prevention strategies, and although current guidelines provide general recommendations, no consensus-based or operationalized guidance exists regarding optimal relapse prevention after successful ECT for major depressive disorder.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20250641",
+      "published": "2026-06-01",
+      "topic": "Depression"
+    },
+    {
       "title": "Pharmacotherapy for post traumatic stress disorder (PTSD)",
       "summary": "Posttraumatic stress disorder (PTSD) is a prevalent and disabling disorder. Evidence that PTSD is characterised by specific psychobiological dysfunctions has contributed to a growing interest in the use of medication in its treatment.",
       "source": "Cochrane Database Syst Rev",
@@ -192,14 +192,6 @@
       "url": "https://doi.org/10.1007/s44470-025-00038-8",
       "published": "2026-04-13",
       "topic": "Insomnia"
-    },
-    {
-      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
-      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
-      "source": "Schizophr Bull",
-      "url": "https://doi.org/10.1093/schbul/sbag023",
-      "published": "2026-03-07",
-      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
@@ -240,6 +232,14 @@
       "url": "https://doi.org/10.1016/j.jad.2025.120132",
       "published": "2026-01-01",
       "topic": "Child and Adolescent Psychiatry"
+    },
+    {
+      "title": "Comparison of antidepressant deprescribing strategies in individuals with clinically remitted depression: a systematic review and network meta-analysis",
+      "summary": "Antidepressants are recommended for moderate-to-severe depression and anxiety, but concerns exist around overprescribing, long-term use, and paucity of evidence-based deprescribing strategies. We aimed to compare the effectiveness of different deprescribing approaches in individuals with clinically remitted depression or anxiety.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(25)00330-x",
+      "published": "2026-01",
+      "topic": "Deprescribing"
     }
   ]
 }
