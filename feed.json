@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:07:21-05:00",
+  "updated": "2026-12-18T11:09:44-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -32,6 +32,14 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
+    },
+    {
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
+      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
+      "published": "2026-12-01",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "A randomised controlled trial of a culturally adapted didactic strategy for suicidal ideation (CADS-S) in young male students in Pakistan",
@@ -82,14 +90,6 @@
       "topic": "ADHD"
     },
     {
-      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
-      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
-      "published": "2026-10",
-      "topic": "Schizophrenia"
-    },
-    {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
       "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
       "source": "J Clin Psychiatry",
@@ -128,14 +128,6 @@
       "url": "https://doi.org/10.1038/s41398-026-04334-6",
       "published": "2026-08-06",
       "topic": "Anxiety"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -202,12 +194,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
-      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
-      "published": "2026-03",
-      "topic": "Combined Treatment"
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
