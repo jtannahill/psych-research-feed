@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:47:05-05:00",
+  "updated": "2026-12-18T16:48:02-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,20 +34,20 @@
       "topic": "FBT"
     },
     {
+      "title": "A randomised controlled trial of a culturally adapted didactic strategy for suicidal ideation (CADS-S) in young male students in Pakistan",
+      "summary": "Suicidal ideation, plans and attempts, is a leading public health issues among adolescents worldwide, including in Pakistan. This study examines the effectiveness of a culturally adapted didactic strategy (CADS) in targeting suicidal ideation and associated symptomatology (ClinicalTrials.gov: NCT05324670).",
+      "source": "Ir J Psychol Med",
+      "url": "https://doi.org/10.1017/ipm.2026.10172",
+      "published": "2026-12",
+      "topic": "Suicide Prevention"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
       "url": "https://doi.org/10.1192/bjp.2026.10580",
       "published": "2026-11",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
-      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
-      "source": "Br J Psychiatry",
-      "url": "https://doi.org/10.1192/bjp.2025.10431",
-      "published": "2026-11",
-      "topic": "Suicide Prevention"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -66,12 +66,12 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
-      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
-      "source": "CDC MMWR",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
-      "published": "2026-10-13",
-      "topic": "Eating Disorders"
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
@@ -114,14 +114,6 @@
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
-      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04334-6",
-      "published": "2026-08-06",
-      "topic": "Anxiety"
-    },
-    {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
       "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
       "source": "Transl Psychiatry",
@@ -136,14 +128,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -186,6 +170,14 @@
       "topic": "Psychopharmacology"
     },
     {
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "published": "2026-05-15",
+      "topic": "Anxiety"
+    },
+    {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
       "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
       "source": "J Affect Disord",
@@ -200,6 +192,14 @@
       "url": "https://doi.org/10.1007/s44470-025-00038-8",
       "published": "2026-04-13",
       "topic": "Insomnia"
+    },
+    {
+      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
+      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
+      "source": "World J Biol Psychiatry",
+      "url": "https://doi.org/10.1080/15622975.2026.2626934",
+      "published": "2026-04",
+      "topic": "Eating Disorders"
     },
     {
       "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
