@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:48:36-05:00",
+  "updated": "2026-12-19T10:53:22-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,14 +34,6 @@
       "topic": "FBT"
     },
     {
-      "title": "A randomised controlled trial of a culturally adapted didactic strategy for suicidal ideation (CADS-S) in young male students in Pakistan",
-      "summary": "Suicidal ideation, plans and attempts, is a leading public health issues among adolescents worldwide, including in Pakistan. This study examines the effectiveness of a culturally adapted didactic strategy (CADS) in targeting suicidal ideation and associated symptomatology (ClinicalTrials.gov: NCT05324670).",
-      "source": "Ir J Psychol Med",
-      "url": "https://doi.org/10.1017/ipm.2026.10172",
-      "published": "2026-12",
-      "topic": "Suicide Prevention"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -50,12 +42,12 @@
       "topic": "Deprescribing"
     },
     {
-      "title": "Telehealth Treatment of Anxiety in Patients With Low-Risk Chest Pain in the Emergency Department: The PACER Randomized Clinical Trial",
-      "summary": "IMPORTANCE: Chest pain is a leading reason for emergency department (ED) visits, with most cases classified as low-risk chest pain (LRCP) after excluding acute coronary syndrome. Many patients with LRCP experience undiagnosed or undertreated anxiety.",
-      "source": "JAMA Intern Med",
-      "url": "https://doi.org/10.1001/jamainternmed.2026.4225",
-      "published": "2026-11-01",
-      "topic": "Anxiety"
+      "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
+      "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
+      "source": "Br J Psychiatry",
+      "url": "https://doi.org/10.1192/bjp.2025.10431",
+      "published": "2026-11",
+      "topic": "Suicide Prevention"
     },
     {
       "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
@@ -106,12 +98,12 @@
       "topic": "Depression"
     },
     {
-      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
-      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
-      "published": "2026-09-01",
-      "topic": "Schizophrenia"
+      "title": "Efficacy of digital cognitive behavioural therapy for insomnia in Armed Forces and Veteran populations - A systematic review and meta-analysis of randomised controlled trials",
+      "summary": "Insomnia is highly prevalent in Armed Forces (AF) and veteran populations and undermines readiness and quality of life. While Cognitive Behavioural Therapy for Insomnia (CBT-I) is first-line, access is limited in military settings, and although digital CBT-I offers a scalable alternative, evidence in this population remains limited and not systematically synthesised.",
+      "source": "Sleep Med",
+      "url": "https://doi.org/10.1016/j.sleep.2026.108974",
+      "published": "2026-09",
+      "topic": "CBT"
     },
     {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
@@ -130,12 +122,12 @@
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
+      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
+      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
       "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
+      "url": "https://doi.org/10.1038/s41398-026-04334-6",
+      "published": "2026-08-06",
+      "topic": "Anxiety"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -202,12 +194,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
-      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
-      "published": "2026-03",
-      "topic": "Combined Treatment"
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
