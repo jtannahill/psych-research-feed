@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:53:10-05:00",
+  "updated": "2026-12-19T17:53:27-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -66,12 +66,28 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
+      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
+      "source": "CDC MMWR",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
+      "published": "2026-10-13",
+      "topic": "Eating Disorders"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
+    },
+    {
+      "title": "Long-term efficacy of cognitive behavioural therapy for insomnia (CBT-I) on depressive symptoms: A systematic review and meta-analysis of randomised controlled trials",
+      "summary": "Depressive symptoms are common in individuals with persistent insomnia. Previous meta-analyses of randomised controlled trials (RCTs) showed that cognitive behavioural therapy for insomnia (CBT-I) can reduce depressive symptoms at post-treatment.",
+      "source": "Sleep Med Rev",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102339",
+      "published": "2026-10",
+      "topic": "CBT"
     },
     {
       "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
@@ -106,20 +122,12 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
-      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121798",
-      "published": "2026-08-15",
+      "title": "Sedentary Behavior and Physical Activity in Individuals With Bipolar Disorder: An Evidence Synthesis and Position Statement From the ISBD Nutrition and Exercise Task Force (NExT)",
+      "summary": "Higher time in sedentary behavior and insufficient physical activity are very common in bipolar disorder (BD). Whereas physical activity and exercise offer significant benefits across mental health, brain health, and heart health in BD.",
+      "source": "Bipolar Disord",
+      "url": "https://doi.org/10.1111/bdi.70164",
+      "published": "2026-08",
       "topic": "Bipolar Disorder"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -128,14 +136,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -194,14 +194,6 @@
       "topic": "Insomnia"
     },
     {
-      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
-      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
-      "source": "World J Biol Psychiatry",
-      "url": "https://doi.org/10.1080/15622975.2026.2626934",
-      "published": "2026-04",
-      "topic": "Eating Disorders"
-    },
-    {
       "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
       "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
       "source": "J Psychiatr Res",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
