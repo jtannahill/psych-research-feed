@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:47:00-05:00",
+  "updated": "2026-12-19T12:48:48-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,6 +34,14 @@
       "topic": "Deprescribing"
     },
     {
+      "title": "Telehealth Treatment of Anxiety in Patients With Low-Risk Chest Pain in the Emergency Department: The PACER Randomized Clinical Trial",
+      "summary": "IMPORTANCE: Chest pain is a leading reason for emergency department (ED) visits, with most cases classified as low-risk chest pain (LRCP) after excluding acute coronary syndrome. Many patients with LRCP experience undiagnosed or undertreated anxiety.",
+      "source": "JAMA Intern Med",
+      "url": "https://doi.org/10.1001/jamainternmed.2026.4225",
+      "published": "2026-11-01",
+      "topic": "Anxiety"
+    },
+    {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
       "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
       "source": "Br J Psychiatry",
@@ -66,20 +74,20 @@
       "topic": "Women's Mental Health"
     },
     {
-      "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
-      "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
-      "source": "CDC MMWR",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766616",
-      "published": "2026-10-13",
-      "topic": "Eating Disorders"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology task force consensus statement on the deprescribing of stimulant medications in adults with ADHD✰",
       "summary": "There is a lack of consensus in the field about the indefinite use of psychostimulants for adult ADHD and the circumstances under which their deprescribing warrants consideration. To address this gap in knowledge, the American Society of Clinical Psychopharmacology (ASCP) convened a Task Force on the deprescribing of psychotropic medications, including stimulant medications for adult ADHD, which entailed a focused literature review and 2-round Delphi survey querying 45 international psychopharmacology experts on factors related to deprescribing.",
       "source": "Eur Neuropsychopharmacol",
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
+    },
+    {
+      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
+      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
+      "published": "2026-10",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
@@ -96,6 +104,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
       "published": "2026-09-01",
       "topic": "Schizophrenia"
+    },
+    {
+      "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
+      "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
+      "source": "Am J Psychiatry",
+      "url": "https://doi.org/10.1176/appi.ajp.20251037",
+      "published": "2026-09-01",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
@@ -120,22 +136,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
-      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
-      "source": "Sleep Breath",
-      "url": "https://doi.org/10.1007/s11325-026-03723-x",
-      "published": "2026-06-04",
-      "topic": "CBT"
-    },
-    {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -170,12 +170,20 @@
       "topic": "Trauma"
     },
     {
-      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
-      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
+      "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
+      "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
       "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "url": "https://doi.org/10.1016/j.jad.2026.121257",
       "published": "2026-05-15",
-      "topic": "Anxiety"
+      "topic": "Psychopharmacology"
+    },
+    {
+      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
+      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2025.121107",
+      "published": "2026-04-15",
+      "topic": "CBT"
     },
     {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
@@ -186,20 +194,12 @@
       "topic": "Insomnia"
     },
     {
-      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
-      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
-      "source": "Schizophr Bull",
-      "url": "https://doi.org/10.1093/schbul/sbag023",
-      "published": "2026-03-07",
-      "topic": "Schizophrenia"
-    },
-    {
-      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
-      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
-      "source": "J Psychiatr Res",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
-      "published": "2026-03",
-      "topic": "Combined Treatment"
+      "title": "World Federation of Societies of Biological Psychiatry (WFSBP) consensus statement on candidate biomarkers for anorexia nervosa",
+      "summary": "This World Federation of Societies of Biological Psychiatry (WFSBP) consensus paper aims to summarise and evaluate the published study results on objectively measurable biological markers associated with anorexia nervosa (AN). The relevant literature was reviewed by the WFSBP Task Forces on Eating Disorders and on Biological Markers, and a consensus regarding the significance of the published evidence was reached.",
+      "source": "World J Biol Psychiatry",
+      "url": "https://doi.org/10.1080/15622975.2026.2626934",
+      "published": "2026-04",
+      "topic": "Eating Disorders"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
