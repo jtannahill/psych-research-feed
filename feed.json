@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T19:45:49-05:00",
+  "updated": "2026-12-18T20:53:13-05:00",
   "items": [
+    {
+      "title": "Efficacy of Non-Invasive Brain Stimulation on the Treatment of Late Life Depression: A Systematic Review and Network Meta-Analysis",
+      "summary": "This network meta-analysis (NMA) aimed to evaluate the comparative efficacy of non-invasive brain stimulation (NIBS) interventions for late-life depression (LLD), with treatment rankings provided as a secondary outcome. We conducted a systematic review and NMA of randomized controlled trials (RCTs) assessing NIBS for major depressive disorder in adults aged ≥ 60 years.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70144",
+      "published": "2027-01",
+      "topic": "Depression"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -10,20 +18,20 @@
       "topic": "Telepsychiatry"
     },
     {
-      "title": "Nutraceuticals and phytoceuticals for the treatment of major depressive disorder: a systematic review and network meta-analysis",
-      "summary": "\"Nutraceuticals\" and \"phytoceuticals\" may have antidepressant activity, prompting an in-depth network meta-analysis of randomized clinical trials (RCTs). Systematic review and network meta-analysis (PubMed/MEDLINE/EMBASE/Scopus/PsycINFO/CENTRAL/ClinicalTrials.gov (until 01/07/2025) of RCTs vs. placebo or treatment as usual (TAU = antidepressants) testing nutraceuticals/phytoceuticals in major depressive disorder (MDD).",
-      "source": "Mol Psychiatry",
-      "url": "https://doi.org/10.1038/s41380-026-03759-1",
-      "published": "2026-12",
-      "topic": "Depression"
-    },
-    {
       "title": "Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study",
       "summary": "Obsessive-compulsive disorder (OCD) is one of the common mental disorders globally. However, there are limited studies on the prevalence of OCD and four other disorders categorized under obsessive-compulsive and related disorders, namely, hoarding disorder, excoriation disorder, body dysmorphic disorder, and trichotillomania.",
       "source": "Am J Psychiatry",
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
+    },
+    {
+      "title": "Efficacy of eye movement desensitization and reprocessing for anxiety: An umbrella review and meta-meta-analysis of randomized controlled trials",
+      "summary": "Anxiety disorders are highly prevalent, and many patients do not remit with first-line treatments. Eye Movement Desensitization and Reprocessing (EMDR) is effective for post-traumatic stress disorder (PTSD), but meta-analytic evidence on anxiety outcomes remains fragmented.",
+      "source": "J Anxiety Disord",
+      "url": "https://doi.org/10.1016/j.janxdis.2026.103243",
+      "published": "2026-12",
+      "topic": "Anxiety"
     },
     {
       "title": "Effects of probiotic supplementation on sleep and psychological outcomes in adults with mild-to-moderate insomnia symptoms and work-related stress: A randomized, placebo-controlled, double-blind trial",
@@ -40,14 +48,6 @@
       "url": "https://doi.org/10.1016/j.brat.2026.105187",
       "published": "2026-12",
       "topic": "FBT"
-    },
-    {
-      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
-      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
-      "published": "2026-12-01",
-      "topic": "Suicide Prevention"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -82,6 +82,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
+    },
+    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -106,14 +114,6 @@
       "topic": "Schizophrenia"
     },
     {
-      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
-      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
-      "published": "2026-09-01",
-      "topic": "Schizophrenia"
-    },
-    {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
       "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
       "source": "J Clin Psychiatry",
@@ -128,22 +128,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121798",
       "published": "2026-08-15",
       "topic": "Bipolar Disorder"
-    },
-    {
-      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
-      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04334-6",
-      "published": "2026-08-06",
-      "topic": "Anxiety"
-    },
-    {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -210,12 +194,28 @@
       "topic": "Insomnia"
     },
     {
+      "title": "Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis",
+      "summary": "Early intervention in first-episode psychosis (FEP) is critical for long-term outcomes with antipsychotic medicines among the primary treatment options. However, existing clinical practice guidelines (CPGs) do not provide sex-specific recommendations, despite females experiencing distinct vulnerabilities to antipsychotic side-effects.",
+      "source": "Schizophr Bull",
+      "url": "https://doi.org/10.1093/schbul/sbag023",
+      "published": "2026-03-07",
+      "topic": "Schizophrenia"
+    },
+    {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
       "summary": "IMPORTANCE: There is a need for greater recognition of clinical psychopharmacology endpoints, including instances where specific psychotropic medications may become unnecessary, redundant, contradictory, or otherwise inappropriate and therefore merit deprescribing. To address circumstances warranting psychotropic medication deprescribing.",
       "source": "JAMA Netw Open",
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
