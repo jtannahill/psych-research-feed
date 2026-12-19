@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:53:22-05:00",
+  "updated": "2026-12-19T11:47:00-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -26,14 +26,6 @@
       "topic": "Work Stress"
     },
     {
-      "title": "Do adolescent, parent, and dyadic behaviors during the family meal predict response to family-based treatment for anorexia nervosa?",
-      "summary": "In family-based treatment (FBT) for anorexia nervosa, patient and caregiver behaviors during the family meal (FM) predict treatment outcomes. Intensive parental coaching (IPC) includes a second FM, yet whether behaviors during IPC predict end-of-treatment (EOT) outcomes is unknown.",
-      "source": "Behav Res Ther",
-      "url": "https://doi.org/10.1016/j.brat.2026.105187",
-      "published": "2026-12",
-      "topic": "FBT"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -56,6 +48,14 @@
       "url": "https://doi.org/10.1097/aog.0000000000006436",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
+    },
+    {
+      "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Acute bipolar depression poses a significant burden and socioeconomic costs. We investigated the comparative efficacy/response/acceptability of pharmacological interventions for acute bipolar depression, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122160",
+      "published": "2026-11-01",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "ACOG Clinical Practice Guideline: Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms",
@@ -82,14 +82,6 @@
       "topic": "ADHD"
     },
     {
-      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
-      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
-      "published": "2026-10",
-      "topic": "Schizophrenia"
-    },
-    {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
       "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
       "source": "J Clin Psychiatry",
@@ -98,12 +90,12 @@
       "topic": "Depression"
     },
     {
-      "title": "Efficacy of digital cognitive behavioural therapy for insomnia in Armed Forces and Veteran populations - A systematic review and meta-analysis of randomised controlled trials",
-      "summary": "Insomnia is highly prevalent in Armed Forces (AF) and veteran populations and undermines readiness and quality of life. While Cognitive Behavioural Therapy for Insomnia (CBT-I) is first-line, access is limited in military settings, and although digital CBT-I offers a scalable alternative, evidence in this population remains limited and not systematically synthesised.",
-      "source": "Sleep Med",
-      "url": "https://doi.org/10.1016/j.sleep.2026.108974",
-      "published": "2026-09",
-      "topic": "CBT"
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
@@ -122,20 +114,28 @@
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Multi-strain probiotic intervention in adults with depressive and anxiety symptoms: A 12-Week pilot study",
-      "summary": "Depressive and anxiety symptoms prevalent in major depressive disorder (MDD), that affects millions globally, with many patients showing incomplete response to standard treatments. This open-label pilot study evaluated the effects of a 12-week multi-strain probiotic supplementation on depressive and anxiety symptoms in 30 adults with depressive and anxiety symptoms (e.g., MDD, adjustment disorder, anxiety disorders).",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04334-6",
-      "published": "2026-08-06",
-      "topic": "Anxiety"
-    },
-    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
+      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
+      "source": "Sleep Breath",
+      "url": "https://doi.org/10.1007/s11325-026-03723-x",
+      "published": "2026-06-04",
+      "topic": "CBT"
+    },
+    {
+      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
+      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
+      "published": "2026-06",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -170,20 +170,12 @@
       "topic": "Trauma"
     },
     {
-      "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
-      "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
       "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121257",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
       "published": "2026-05-15",
-      "topic": "Psychopharmacology"
-    },
-    {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
+      "topic": "Anxiety"
     },
     {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
@@ -200,6 +192,14 @@
       "url": "https://doi.org/10.1093/schbul/sbag023",
       "published": "2026-03-07",
       "topic": "Schizophrenia"
+    },
+    {
+      "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
+      "summary": "Quetiapine is an atypical antipsychotic with a broad spectrum of use including anti-anxiety and mood stabilizing properties and has proved effective in mood disorders, such as major depressive disorder and bipolar depression. An integration of cognitive behavioral therapy (CBT) with pharmacological treatment has shown to outperform drugs alone in reducing suicide risk for patients with mood disorders.",
+      "source": "J Psychiatr Res",
+      "url": "https://doi.org/10.1016/j.jpsychires.2026.01.005",
+      "published": "2026-03",
+      "topic": "Combined Treatment"
     },
     {
       "title": "Recommendations for the Deprescribing of Psychotropic Medications: A Consensus Statement From the American Society of Clinical Psychopharmacology Task Force",
