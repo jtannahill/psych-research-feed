@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:52:59-05:00",
+  "updated": "2026-12-19T14:45:53-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -34,6 +34,14 @@
       "topic": "Deprescribing"
     },
     {
+      "title": "Telehealth Treatment of Anxiety in Patients With Low-Risk Chest Pain in the Emergency Department: The PACER Randomized Clinical Trial",
+      "summary": "IMPORTANCE: Chest pain is a leading reason for emergency department (ED) visits, with most cases classified as low-risk chest pain (LRCP) after excluding acute coronary syndrome. Many patients with LRCP experience undiagnosed or undertreated anxiety.",
+      "source": "JAMA Intern Med",
+      "url": "https://doi.org/10.1001/jamainternmed.2026.4225",
+      "published": "2026-11-01",
+      "topic": "Anxiety"
+    },
+    {
       "title": "Implementation of an integrated community-based suicide prevention programme, Gujarat, India: cluster randomised controlled trial",
       "summary": "In low- and middle-income countries (LMICs), suicide is a major problem. Research on the effectiveness of large-scale suicide prevention interventions is limited.",
       "source": "Br J Psychiatry",
@@ -50,20 +58,20 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Acute bipolar depression poses a significant burden and socioeconomic costs. We investigated the comparative efficacy/response/acceptability of pharmacological interventions for acute bipolar depression, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122160",
+      "published": "2026-11-01",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "ACOG Clinical Practice Guideline: Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms",
       "summary": "To provide evidence-based recommendations for the management of vasomotor, sleep, and mood symptoms related to spontaneous menopause and induced menopause (at or beyond age 40 years). TARGET POPULATION: Perimenopausal and postmenopausal individuals assigned female sex at birth (ie, women, transgender men, and gender-diverse individuals) with vasomotor, sleep, and mood symptoms related to spontaneous or induced menopause.",
       "source": "Obstet Gynecol",
       "url": "https://doi.org/10.1097/aog.0000000000006428",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
-    },
-    {
-      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
-      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
-      "source": "J Child Psychol Psychiatry",
-      "url": "https://doi.org/10.1111/jcpp.70185",
-      "published": "2026-11",
-      "topic": "FBT"
     },
     {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
@@ -122,20 +130,20 @@
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
-    },
-    {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
       "summary": "IMPORTANCE: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD.",
       "source": "JAMA Psychiatry",
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
+      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
+      "published": "2026-06",
+      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -178,28 +186,12 @@
       "topic": "Psychopharmacology"
     },
     {
-      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
-      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121275",
-      "published": "2026-05-15",
-      "topic": "Anxiety"
-    },
-    {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
       "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
       "source": "J Affect Disord",
       "url": "https://doi.org/10.1016/j.jad.2025.121107",
       "published": "2026-04-15",
       "topic": "CBT"
-    },
-    {
-      "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
-      "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
-      "source": "J Clin Sleep Med",
-      "url": "https://doi.org/10.1007/s44470-025-00038-8",
-      "published": "2026-04-13",
-      "topic": "Insomnia"
     },
     {
       "title": "Effect of adding cognitive behavioral therapy to quetiapine on suicide risk, depressive symptoms, and coping style in adult patients with mood disorders",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
