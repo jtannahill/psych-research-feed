@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:47:05-05:00",
+  "updated": "2026-12-19T22:47:46-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -16,14 +16,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20250944",
       "published": "2026-12-01",
       "topic": "OCD"
-    },
-    {
-      "title": "Effects of probiotic supplementation on sleep and psychological outcomes in adults with mild-to-moderate insomnia symptoms and work-related stress: A randomized, placebo-controlled, double-blind trial",
-      "summary": "This study aimed to investigate the effects of the Cerebiome® probiotic supplement on mild to moderate insomnia symptoms associated with work-related stress. Using a randomized, placebo-controlled, double-blind, parallel design, adults aged 18-65 with mild to moderate insomnia symptoms but no diagnosis of mental disorder or severe psychosocial distress, were randomized at a 1:1 ratio to receive probiotics or placebo daily for 12 weeks.",
-      "source": "Sleep Med",
-      "url": "https://doi.org/10.1016/j.sleep.2026.109223",
-      "published": "2026-12",
-      "topic": "Work Stress"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -112,6 +104,14 @@
       "url": "https://doi.org/10.4088/jcp.26r16478",
       "published": "2026-08-31",
       "topic": "Substance Use"
+    },
+    {
+      "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
+      "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
+      "source": "BMJ Open",
+      "url": "https://doi.org/10.1136/bmjopen-2026-121419",
+      "published": "2026-08-21",
+      "topic": "Work Stress"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
