@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:47:34-05:00",
+  "updated": "2026-12-20T12:45:58-05:00",
   "items": [
     {
       "title": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial",
@@ -34,6 +34,14 @@
       "topic": "Work Stress"
     },
     {
+      "title": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
+      "summary": "IMPORTANCE: Adults and youths are increasingly confiding in generative artificial intelligence (AI) chatbots for help with suicidal thoughts. However, there is no guidance on best practices for chatbot responses to suicide risk disclosure or taxonomies of potential harms, benefits, or contextual factors that may impact responses.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.48346",
+      "published": "2026-12-01",
+      "topic": "Suicide Prevention"
+    },
+    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -58,12 +66,28 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Acute bipolar depression poses a significant burden and socioeconomic costs. We investigated the comparative efficacy/response/acceptability of pharmacological interventions for acute bipolar depression, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.122160",
+      "published": "2026-11-01",
+      "topic": "Bipolar Disorder"
+    },
+    {
       "title": "ACOG Clinical Practice Guideline: Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms",
       "summary": "To provide evidence-based recommendations for the management of vasomotor, sleep, and mood symptoms related to spontaneous menopause and induced menopause (at or beyond age 40 years). TARGET POPULATION: Perimenopausal and postmenopausal individuals assigned female sex at birth (ie, women, transgender men, and gender-diverse individuals) with vasomotor, sleep, and mood symptoms related to spontaneous or induced menopause.",
       "source": "Obstet Gynecol",
       "url": "https://doi.org/10.1097/aog.0000000000006428",
       "published": "2026-11-01",
       "topic": "Women's Mental Health"
+    },
+    {
+      "title": "A randomized controlled trial of brief interoceptive exposure and family-based treatment for adolescents with low-weight eating disorders",
+      "summary": "Family-Based Treatment (FBT) is evidence based for patients younger than 18 with anorexia nervosa; however, continued refinement of FBT is needed to increase response and remission rates. This study aimed to compare traditional FBT with an interoceptive exposure (IE) intervention that targets visceral sensitivity and autonomous eating in a family context.",
+      "source": "J Child Psychol Psychiatry",
+      "url": "https://doi.org/10.1111/jcpp.70185",
+      "published": "2026-11",
+      "topic": "FBT"
     },
     {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
@@ -80,14 +104,6 @@
       "url": "https://doi.org/10.1016/j.euroneuro.2026.112863",
       "published": "2026-10",
       "topic": "ADHD"
-    },
-    {
-      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
-      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
-      "published": "2026-10",
-      "topic": "Schizophrenia"
     },
     {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
@@ -114,20 +130,20 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
-      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
-      "source": "Eur Neuropsychopharmacol",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
-      "published": "2026-07",
-      "topic": "Bipolar Disorder"
+      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
+      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
+      "source": "Transl Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04210-3",
+      "published": "2026-07-29",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -136,14 +152,6 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
-    },
-    {
-      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
-      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
-      "published": "2026-06",
-      "topic": "Perinatal Mental Health"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -208,14 +216,6 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
-    },
-    {
-      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
-      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
-      "source": "Acta Psychiatr Scand",
-      "url": "https://doi.org/10.1111/acps.70051",
-      "published": "2026-02",
-      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
