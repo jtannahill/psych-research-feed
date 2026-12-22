@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-22T11:51:24-05:00",
+  "updated": "2026-12-22T13:51:21-05:00",
   "items": [
-    {
-      "title": "Interventions to support recovery of people with psychosis in low-income and middle-income countries: a systematic review",
-      "summary": "This systematic review synthesises the evidence on effectiveness and cost-effectiveness of interventions to support the recovery of people with psychosis in low-income and middle-income countries (LMICs). Prioritised recovery-oriented outcomes were defined as social inclusion, personal recovery, reduction in stigma and discrimination, and protection from human rights violations.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00033-7",
-      "published": "2027-01",
-      "topic": "Schizophrenia"
-    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -74,6 +66,14 @@
       "topic": "Women's Mental Health"
     },
     {
+      "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+      "summary": "3,4-Methylenedioxymethamphetamine (MDMA) has emerged as a potential treatment for post-traumatic stress disorder (PTSD). However, rapidly changing evidence in a fast-moving field can be challenging to integrate.",
+      "source": "Neuropsychopharmacology",
+      "url": "https://doi.org/10.1038/s41386-026-02575-z",
+      "published": "2026-11",
+      "topic": "Trauma"
+    },
+    {
       "title": "Supplements: Prevalence of Binge Eating Behavior Among High School Students and Associations with Social Media Use, Mental Health, and Suicide Risk - Youth Risk Behavior Survey, United States, 2025",
       "summary": "This report describes the prevalence of binge eating among U.S. high school students, identifies disproportionately affected groups, and examines associations between binge eating and social media use, mental health, and suicide risk.",
       "source": "CDC MMWR",
@@ -106,20 +106,20 @@
       "topic": "Depression"
     },
     {
+      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
+      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
+      "source": "JAMA Psychiatry",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
+      "published": "2026-09-01",
+      "topic": "Schizophrenia"
+    },
+    {
       "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
       "summary": "Clinicians treating pediatric anxiety disorders have inadequate information to decide which evidence-based treatment should initiate care and what strategies to adopt when initial care proves to be insufficient. The authors sought to determine whether beginning treatment with fluoxetine or exposure-based CBT yielded better outcomes, and, if 3 months of treatment failed to produce remission, whether optimizing the initial treatment or adding the other treatment modality (combination therapy) yielded better outcomes.",
       "source": "Am J Psychiatry",
       "url": "https://doi.org/10.1176/appi.ajp.20251037",
       "published": "2026-09-01",
       "topic": "Combined Treatment"
-    },
-    {
-      "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
-      "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.26r16478",
-      "published": "2026-08-31",
-      "topic": "Substance Use"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
