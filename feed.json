@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T10:47:39-05:00",
+  "updated": "2026-12-22T11:51:24-05:00",
   "items": [
+    {
+      "title": "Interventions to support recovery of people with psychosis in low-income and middle-income countries: a systematic review",
+      "summary": "This systematic review synthesises the evidence on effectiveness and cost-effectiveness of interventions to support the recovery of people with psychosis in low-income and middle-income countries (LMICs). Prioritised recovery-oriented outcomes were defined as social inclusion, personal recovery, reduction in stigma and discrimination, and protection from human rights violations.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00033-7",
+      "published": "2027-01",
+      "topic": "Schizophrenia"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -96,14 +104,6 @@
       "url": "https://doi.org/10.4088/jcp.htrdachi2508",
       "published": "2026-09-04",
       "topic": "Depression"
-    },
-    {
-      "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
-      "summary": "IMPORTANCE: Significant weight gain is a concerning adverse effect of antipsychotic medications experienced by patients with schizophrenia spectrum disorders (SSDs). Its high prevalence and significant contribution to cardiometabolic morbidity in this population warrant better consensus on the management of antipsychotic-induced weight gain and related comorbidity.",
-      "source": "JAMA Psychiatry",
-      "url": "https://doi.org/10.1001/jamapsychiatry.2026.1814",
-      "published": "2026-09-01",
-      "topic": "Schizophrenia"
     },
     {
       "title": "A Pragmatic SMART Study of Medication and CBT Sequencing in Pediatric Anxiety Disorders: A Randomized Clinical Trial",
