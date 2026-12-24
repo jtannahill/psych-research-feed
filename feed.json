@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T00:46:26-05:00",
+  "updated": "2026-12-24T11:48:54-05:00",
   "items": [
+    {
+      "title": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial",
+      "summary": "IMPORTANCE: Insomnia and mood symptoms are globally prevalent, burdening health care systems. Although growing evidence supports the efficacy of traditional Chinese medicine (TCM) for treating insomnia, depression, and anxiety, large-scale, primary care evaluations in a clinical setting remain lacking.",
+      "source": "JAMA Netw Open",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.49482",
+      "published": "2026-12-01",
+      "topic": "Anxiety"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -184,14 +192,6 @@
       "url": "https://doi.org/10.1016/j.jad.2026.121257",
       "published": "2026-05-15",
       "topic": "Psychopharmacology"
-    },
-    {
-      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
-      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121275",
-      "published": "2026-05-15",
-      "topic": "Anxiety"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
