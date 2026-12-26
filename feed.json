@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-26T05:47:59-05:00",
+  "updated": "2026-12-26T06:50:03-05:00",
   "items": [
-    {
-      "title": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial",
-      "summary": "IMPORTANCE: Insomnia and mood symptoms are globally prevalent, burdening health care systems. Although growing evidence supports the efficacy of traditional Chinese medicine (TCM) for treating insomnia, depression, and anxiety, large-scale, primary care evaluations in a clinical setting remain lacking.",
-      "source": "JAMA Netw Open",
-      "url": "https://doi.org/10.1001/jamanetworkopen.2026.49482",
-      "published": "2026-12-01",
-      "topic": "Anxiety"
-    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -154,6 +146,14 @@
       "topic": "DBT"
     },
     {
+      "title": "The global prevalence of major depressive disorder during the peripartum period: a systematic review and meta-regression",
+      "summary": "For a meaningful global health response to major depressive disorder (MDD) during the peripartum period, its global distribution needs to be understood. The aim of this study was to conduct a systematic review of the prevalence of MDD during the peripartum period to assess sources of data heterogeneity and trends in prevalence during pregnancy and the postpartum period.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00085-4",
+      "published": "2026-06",
+      "topic": "Perinatal Mental Health"
+    },
+    {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
       "summary": "Optimising the dosage of pharmacological treatments for ADHD is key to maximising their benefits, yet most clinical guidelines provide only limited information on this issue. Dose-effect relationships have not been comprehensively assessed across all ADHD medications and age groups, despite growing concerns about subtherapeutic prescribing.",
       "source": "Lancet Psychiatry",
@@ -186,12 +186,12 @@
       "topic": "Trauma"
     },
     {
-      "title": "Systematic review and meta-analysis of intranasal esketamine for treatment-resistant depression: Evidence from real-world studies",
-      "summary": "Intranasal esketamine has demonstrated efficacy and safety for treatment-resistant depression in randomized controlled trials, however the generalizability of these findings to clinical practice remains unclear. This systematic review and meta-analysis aimed to synthesize real-world evidence of intranasal esketamine in patients with treatment-resistant depression.",
+      "title": "An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety",
+      "summary": "Generalized Anxiety Disorder (GAD) is prevalent and often co-occurs with depression, contributing to significant disability and healthcare burden. Although treatments such as CBT and SSRIs are effective, access remains limited.",
       "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121257",
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
       "published": "2026-05-15",
-      "topic": "Psychopharmacology"
+      "topic": "Anxiety"
     },
     {
       "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
