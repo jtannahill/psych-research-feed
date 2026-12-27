@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:52:15-05:00",
+  "updated": "2026-12-27T10:55:04-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -24,6 +24,14 @@
       "url": "https://doi.org/10.1016/j.sleep.2026.109223",
       "published": "2026-12",
       "topic": "Work Stress"
+    },
+    {
+      "title": "Comparative efficacy and acceptability of antidepressants in the long-term treatment of major depressive disorder: a systematic review and network meta-analysis",
+      "summary": "Major depressive disorder carries high risks of relapse and chronicity, necessitating treatments that achieve and maintain response (sustained response). This study aimed to compare antidepressants on their ability to achieve sustained response, and on acceptability, by synthesising data from randomised controlled trials.",
+      "source": "Lancet Psychiatry",
+      "url": "https://doi.org/10.1016/s2215-0366(26)00326-3",
+      "published": "2026-12",
+      "topic": "Depression"
     },
     {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
@@ -88,14 +96,6 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
       "published": "2026-10",
       "topic": "Schizophrenia"
-    },
-    {
-      "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
-      "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.htrdachi2508",
-      "published": "2026-09-04",
-      "topic": "Depression"
     },
     {
       "title": "Pharmacological Interventions for Weight Reduction in Patients With Schizophrenia Treated With Antipsychotics: A Systematic Review and Network Meta-Analysis",
