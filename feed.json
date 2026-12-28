@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:51:11-05:00",
+  "updated": "2026-12-27T23:50:52-05:00",
   "items": [
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
@@ -130,6 +130,14 @@
       "topic": "Bipolar Disorder"
     },
     {
+      "title": "Acceptance and commitment therapy for insomnia: an updated meta-analysis of randomized controlled trials",
+      "summary": "To evaluate the effects of acceptance and commitment therapy (ACT) for insomnia compared with waitlist/standard control conditions and cognitive behavioral therapy for insomnia (CBT-I). A systematic review and meta-analysis of randomized controlled trials was conducted.",
+      "source": "J Clin Sleep Med",
+      "url": "https://doi.org/10.1007/s44470-026-00125-4",
+      "published": "2026-08-03",
+      "topic": "Insomnia"
+    },
+    {
       "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
       "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
       "source": "Transl Psychiatry",
@@ -152,14 +160,6 @@
       "url": "https://doi.org/10.1016/s2215-0366(26)00091-x",
       "published": "2026-06",
       "topic": "ADHD"
-    },
-    {
-      "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
-      "summary": "BACKGROUND AND Insomnia is a common symptom in depressive disorder, affecting up to 80% of those patients. Evidences suggest that sleep symptom improvements could alleviating depressive symptoms and reducing relapse.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2026.121378",
-      "published": "2026-06-01",
-      "topic": "Insomnia"
     },
     {
       "title": "A Global Delphi-Based Expert Consensus on Relapse Prevention Strategies Following Successful Electroconvulsive Therapy for Major Depressive Disorder",
