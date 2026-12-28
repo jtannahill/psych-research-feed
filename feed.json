@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27T23:50:52-05:00",
+  "updated": "2026-12-28T00:52:02-05:00",
   "items": [
+    {
+      "title": "Position statement on menopausal hormone therapy (MHT) by the Italian Society of Gynecology of the Third Age (SIGiTE), the Italian Society of Menopause (SIM) and the Italian Society of Gynecology and Obstetrics (SIGO)",
+      "summary": "Menopause is a critical period for most women due to the possibility of being accompanied by several negative consequences for overall health, such as increased cardiovascular risk, bone and muscle loss, mood and sexual dysfunctions and genitourinary syndrome of menopause (GSM), all of which markedly affect quality of life.",
+      "source": "Eur J Obstet Gynecol Reprod Biol",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115607",
+      "published": "2026-12-13",
+      "topic": "Women's Mental Health"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -40,14 +48,6 @@
       "url": "https://doi.org/10.1192/bjp.2025.10431",
       "published": "2026-11",
       "topic": "Suicide Prevention"
-    },
-    {
-      "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
-      "summary": "Perimenopause is a clinically heterogeneous stage of reproductive aging with unique physiology distinct from menopause. It is variably defined, lacks specific guidelines or practice recommendations, and can be challenging for clinicians to manage.",
-      "source": "Obstet Gynecol",
-      "url": "https://doi.org/10.1097/aog.0000000000006436",
-      "published": "2026-11-01",
-      "topic": "Women's Mental Health"
     },
     {
       "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
