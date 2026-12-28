@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27T18:53:43-05:00",
+  "updated": "2026-12-27T19:55:28-05:00",
   "items": [
+    {
+      "title": "Position statement on menopausal hormone therapy (MHT) by the Italian Society of Gynecology of the Third Age (SIGiTE), the Italian Society of Menopause (SIM) and the Italian Society of Gynecology and Obstetrics (SIGO)",
+      "summary": "Menopause is a critical period for most women due to the possibility of being accompanied by several negative consequences for overall health, such as increased cardiovascular risk, bone and muscle loss, mood and sexual dysfunctions and genitourinary syndrome of menopause (GSM), all of which markedly affect quality of life.",
+      "source": "Eur J Obstet Gynecol Reprod Biol",
+      "url": "https://doi.org/10.1016/j.ejogrb.2026.115607",
+      "published": "2026-12-13",
+      "topic": "Women's Mental Health"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -18,14 +26,6 @@
       "topic": "OCD"
     },
     {
-      "title": "Effects of probiotic supplementation on sleep and psychological outcomes in adults with mild-to-moderate insomnia symptoms and work-related stress: A randomized, placebo-controlled, double-blind trial",
-      "summary": "This study aimed to investigate the effects of the Cerebiome® probiotic supplement on mild to moderate insomnia symptoms associated with work-related stress. Using a randomized, placebo-controlled, double-blind, parallel design, adults aged 18-65 with mild to moderate insomnia symptoms but no diagnosis of mental disorder or severe psychosocial distress, were randomized at a 1:1 ratio to receive probiotics or placebo daily for 12 weeks.",
-      "source": "Sleep Med",
-      "url": "https://doi.org/10.1016/j.sleep.2026.109223",
-      "published": "2026-12",
-      "topic": "Work Stress"
-    },
-    {
       "title": "The American Society of Clinical Psychopharmacology (ASCP) task force on the deprescribing of psychotropic medications for mood disorders: Delphi expert consensus",
       "summary": "The American Society of Clinical Psychopharmacology convened a 45-member international expert task force to identify circumstances supporting the deprescribing of core psychotropic medications for major depressive disorder (MDD) and bipolar disorders. Three Delphi survey rounds plus a selective literature review identified points of consensus (predefined as ≥75% agreement) about when antidepressant, antipsychotic, mood stabiliser and sedative-hypnotic deprescribing is warranted.",
       "source": "Br J Psychiatry",
@@ -40,14 +40,6 @@
       "url": "https://doi.org/10.1192/bjp.2025.10431",
       "published": "2026-11",
       "topic": "Suicide Prevention"
-    },
-    {
-      "title": "Hormonal Options for Perimenopause: A Clinician Toolkit",
-      "summary": "Perimenopause is a clinically heterogeneous stage of reproductive aging with unique physiology distinct from menopause. It is variably defined, lacks specific guidelines or practice recommendations, and can be challenging for clinicians to manage.",
-      "source": "Obstet Gynecol",
-      "url": "https://doi.org/10.1097/aog.0000000000006436",
-      "published": "2026-11-01",
-      "topic": "Women's Mental Health"
     },
     {
       "title": "Efficacy, acceptability, and related outcomes of pharmacological interventions for acute bipolar depression: A systematic review and dose-related network meta-analysis across different age groups",
@@ -82,14 +74,6 @@
       "topic": "ADHD"
     },
     {
-      "title": "Improving access to antipsychotic medications for schizophrenia in Ethiopia, Nigeria, Rwanda, and South Africa: an evidence-based global consensus",
-      "summary": "There are disparities in access to antipsychotics for schizophrenia across different country settings. Improving access to a wider and more equitable range of medications in low-income and middle-income countries is a priority.",
-      "source": "Lancet Psychiatry",
-      "url": "https://doi.org/10.1016/s2215-0366(26)00228-2",
-      "published": "2026-10",
-      "topic": "Schizophrenia"
-    },
-    {
       "title": "Treatment-Resistant Depression as a Dynamic Continuum: A Consensus Panel Report on Mechanism-Informed Pharmacologic Sequencing",
       "summary": "Treatment-resistant depression (TRD) affects a substantial proportion of patients with major depressive disorder and is associated with significant functional impairment, elevated suicide risk, and increased treatment complexity. In December 2025, a multidisciplinary expert consensus panel convened in Boston, Massachusetts, to address contemporary challenges in the identification and pharmacologic management of TRD.",
       "source": "J Clin Psychiatry",
@@ -122,20 +106,28 @@
       "topic": "Substance Use"
     },
     {
-      "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
-      "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
-      "source": "BMJ",
-      "url": "https://doi.org/10.1136/bmj-2026-100216",
-      "published": "2026-08-11",
+      "title": "Mental health interventions for occupational stress and burnout among special education teachers: a scoping review",
+      "summary": "Occupational stress and burnout are prevalent among special education teachers and are associated with a range of professional, organisational and systemic challenges within educational settings. These challenges can adversely affect teachers' mental health, well-being and professional functioning, highlighting the need for effective interventions to support their workforce.",
+      "source": "BMJ Open",
+      "url": "https://doi.org/10.1136/bmjopen-2026-121419",
+      "published": "2026-08-21",
+      "topic": "Work Stress"
+    },
+    {
+      "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
+      "summary": "Bipolar disorder (BD) is a chronic mental illness that requires lifelong treatment. We investigated the comparative efficacy and safety of pharmacological interventions for bipolar maintenance, considering dose effects across different age groups.",
+      "source": "J Affect Disord",
+      "url": "https://doi.org/10.1016/j.jad.2026.121798",
+      "published": "2026-08-15",
       "topic": "Bipolar Disorder"
     },
     {
-      "title": "Abnormalities of intrinsic brain activity in late-life depression: a meta-analysis of resting-state functional imaging studies",
-      "summary": "Neuroimaging studies using a variety of techniques have demonstrated abnormal patterns of spontaneous brain activity in patients with late-life depression (LLD). However, the findings are variable and often inconsistent, hindering understanding of underlying neuropathology.",
-      "source": "Transl Psychiatry",
-      "url": "https://doi.org/10.1038/s41398-026-04210-3",
-      "published": "2026-07-29",
-      "topic": "Geriatric Psychiatry"
+      "title": "Guidelines for the prevention of psychosis from the World Federation of Societies of Biological Psychiatry (WFSBP) and EPI Canada",
+      "summary": "To prepare evidence-based guidelines on psychosis prevention. We reviewed evidence on risk factors for/age at onset of psychosis, tools to assess clinical high-risk of psychosis (CHR-P), transition rates, risk calculation/ethical considerations around risk communication, CHR-P biological/clinical correlates, efficacy/cost-effectiveness of interventions/psychosis prevention services.",
+      "source": "World J Biol Psychiatry",
+      "url": "https://doi.org/10.1080/15622975.2026.2651738",
+      "published": "2026-07",
+      "topic": "Schizophrenia"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -144,6 +136,14 @@
       "url": "https://doi.org/10.1001/jamapsychiatry.2026.0418",
       "published": "2026-07-01",
       "topic": "DBT"
+    },
+    {
+      "title": "Efficacy of fully automated digital cognitive behavioral therapy for insomnia in adults: a systematic review and meta-analysis",
+      "summary": "Fully automated digital cognitive behavioral therapy for insomnia (dCBT-I) is increasingly used as a scalable intervention for adults with insomnia. Although recent reviews have supported its overall efficacy, uncertainty remains regarding the interpretation of platform-related differences across trials.",
+      "source": "Sleep Breath",
+      "url": "https://doi.org/10.1007/s11325-026-03723-x",
+      "published": "2026-06-04",
+      "topic": "CBT"
     },
     {
       "title": "Pharmacological interventions for ADHD: a systematic review and dose-effect network meta-analysis",
@@ -194,14 +194,6 @@
       "topic": "Anxiety"
     },
     {
-      "title": "A meta-analysis of the intervention effect of cognitive behavioral therapy on adult ADHD",
-      "summary": "This meta-analysis systematically evaluated the efficacy of Cognitive Behavioral Therapy (CBT) for adult Attention-Deficit/Hyperactivity Disorder (ADHD). A systematic search was conducted across PubMed, Medline, and the Cochrane Library to identify relevant randomized controlled trials (RCTs).",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.121107",
-      "published": "2026-04-15",
-      "topic": "CBT"
-    },
-    {
       "title": "Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
       "summary": "This guideline establishes clinical practice recommendations for combination treatment of chronic insomnia disorder in adults, defined here as treatment with cognitive-behavioral therapy for insomnia (CBT-I) started concurrently with pharmacotherapy. The American Academy of Sleep Medicine (AASM) commissioned a task force of experts in sleep medicine to develop recommendations and assign strengths to those recommendations based on a systematic review of the literature and an assessment of the evidence using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) process.",
       "source": "J Clin Sleep Med",
@@ -216,6 +208,14 @@
       "url": "https://doi.org/10.1001/jamanetworkopen.2026.0043",
       "published": "2026-02-02",
       "topic": "Deprescribing"
+    },
+    {
+      "title": "Comparative Efficacy and Tolerability of Multiple Antipsychotics Across Varying Doses for Neuropsychiatric Symptoms of Dementia Including Alzheimer's Disease: A Dose-Response Model-Based Network Meta-Analysis",
+      "summary": "Antipsychotics are widely used for neuropsychiatric symptoms (NPSs) in dementia including Alzheimer's disease (AD), yet balancing efficacy and safety remains a major clinical challenge. Relevant randomized controlled trials were identified through a comprehensive literature search of CENTRAL, PubMed, CINAHL, and ClinicalTrials.gov.",
+      "source": "Acta Psychiatr Scand",
+      "url": "https://doi.org/10.1111/acps.70051",
+      "published": "2026-02",
+      "topic": "Geriatric Psychiatry"
     },
     {
       "title": "Clinical Practice Guideline: Assessment and Treatment of Adolescents and Young Adults With Substance Use Disorders and Problematic Substance Use (Excluding Tobacco)",
