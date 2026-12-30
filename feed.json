@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-28T10:54:02-05:00",
+  "updated": "2026-12-30T03:50:37-05:00",
   "items": [
+    {
+      "title": "Internet-based cognitive behavioral therapy for common mental disorders in children and adolescents: a systematic review and meta-analysis of randomized controlled trials",
+      "summary": "Evidence on the efficacy of internet-based cognitive behavioral therapy (iCBT) in children and adolescents with clinically diagnosed common mental disorders remains fragmented, and the relative efficacy of guided and unguided iCBT is unclear. The objective of the current study is to evaluate the efficacy of iCBT in reducing symptoms of depressive disorders, anxiety disorders, obsessive-compulsive disorder (OCD), and post-traumatic stress disorder (PTSD), and to further examine differences in efficacy between guided and unguided iCBT.",
+      "source": "Translational Psychiatry",
+      "url": "https://doi.org/10.1038/s41398-026-04581-7",
+      "published": "2026-12-30",
+      "topic": "CBT"
+    },
     {
       "title": "Telepsychiatry and Rural Mental Health Access in U.S. Health Care: An Integrative Review of Appointment Access, Utilization, and Care Continuity",
       "summary": "Rural mental health care access in the United States (U.S.) has remained limited because of psychiatrist shortages, geographic isolation, transportation barriers, and long appointment wait times. Sixty-five percent of nonmetropolitan counties lack a practicing psychiatrist, rising to 80% in the most remote noncore counties.",
@@ -112,14 +120,6 @@
       "url": "https://doi.org/10.1176/appi.ajp.20251037",
       "published": "2026-09-01",
       "topic": "Combined Treatment"
-    },
-    {
-      "title": "Pharmacotherapies for Co-Occurring Stimulant Use Disorder and Attention-Deficit/Hyperactivity Disorder: A Network Meta-Analysis",
-      "summary": "To evaluate the benefit of pharmacotherapies for adults with co-occurring stimulant use disorder (StUD) and attention-deficit/hyperactivity disorder (ADHD) using network meta-analysis. Data Sources: Searches were conducted of PubMed, Embase, Scopus, Web of Science, and ClinicalTrials.gov from inception to February 2026, without language restrictions.",
-      "source": "J Clin Psychiatry",
-      "url": "https://doi.org/10.4088/jcp.26r16478",
-      "published": "2026-08-31",
-      "topic": "Substance Use"
     },
     {
       "title": "Efficacy and safety of pharmacological interventions for the maintenance of bipolar disorder: A systematic review and dose-related network meta-analysis across different age groups",
