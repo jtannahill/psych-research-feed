@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:52:03-05:00",
+  "updated": "2027-01-02T00:51:41-05:00",
   "items": [
     {
       "title": "Effects of ketamine and esketamine on death, suicidal behaviour and suicidal ideation in psychiatric disorders: a systematic review and meta-analysis",
@@ -130,6 +130,14 @@
       "topic": "Substance Use"
     },
     {
+      "title": "Therapist-guided and self-guided internet-based behavioural activation versus treatment as usual for adolescents with depression: randomised controlled trial with economic evaluation",
+      "summary": "Adolescent depression is a major public health concern with limited access to effective treatments. Behavioural activation (BA) is a suitable intervention for digital delivery, but definitive adolescent trials are scarce.",
+      "source": "BMJ Ment Health",
+      "url": "https://doi.org/10.1136/bmjment-2026-302619",
+      "published": "2026-08-19",
+      "topic": "Child and Adolescent Psychiatry"
+    },
+    {
       "title": "Evidence based interventions for bipolar disorder across phases and age groups: living umbrella review, evaluation, analysis, and communication hub (U-REACH) project",
       "summary": "To systematically evaluate the certainty of evidence for treatment strategies across age groups and mood phases in bipolar disorder, and develop an open access web platform to facilitate shared decision making. Living umbrella review, evaluation, analysis, and communication hub (U-REACH) project.",
       "source": "BMJ",
@@ -144,6 +152,14 @@
       "url": "https://doi.org/10.1038/s41398-026-04210-3",
       "published": "2026-07-29",
       "topic": "Geriatric Psychiatry"
+    },
+    {
+      "title": "Treatment of bipolar depression: results from a comprehensive network meta-analysis and updated systematic review",
+      "summary": "Depressive episodes present a treatment challenge in bipolar disorder (BD), and an urgent need exists for novel treatment options. This review sought to revisit the results from a recent network meta-analysis (NMA) that examined treatment options for bipolar depression and to update those findings with a complementary systematic review (PROSPERO-ID: CRD42020171726).",
+      "source": "Eur Neuropsychopharmacol",
+      "url": "https://doi.org/10.1016/j.euroneuro.2026.112818",
+      "published": "2026-07",
+      "topic": "Bipolar Disorder"
     },
     {
       "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial",
@@ -224,22 +240,6 @@
       "url": "https://doi.org/10.1016/j.jaac.2025.08.006",
       "published": "2026-02",
       "topic": "Substance Use"
-    },
-    {
-      "title": "Zuranolone and Brexanolone for the Treatment of Postpartum Depression",
-      "summary": "This Clinical Practice Update provides revised guidance on the use of brexanolone and zuranolone in the postpartum period for depression that has onset in the third trimester or within 4 weeks postpartum. This document is a focused update of related content in Clinical Practice Guideline No.",
-      "source": "Obstet Gynecol",
-      "url": "https://doi.org/10.1097/aog.0000000000006093",
-      "published": "2026-01-01",
-      "topic": "Perinatal Mental Health"
-    },
-    {
-      "title": "Efficacy and safety of transcranial magnetic stimulation in the treatment of children, adolescents and young adults with depression: A meta-analysis of randomized controlled trials",
-      "summary": "Depression among young populations remains a major public health concern with limited treatment options. While repeated transcranial magnetic stimulation (rTMS) benefits adults with depression, its efficacy and safety in younger populations are unclear.",
-      "source": "J Affect Disord",
-      "url": "https://doi.org/10.1016/j.jad.2025.120132",
-      "published": "2026-01-01",
-      "topic": "Child and Adolescent Psychiatry"
     }
   ]
 }
